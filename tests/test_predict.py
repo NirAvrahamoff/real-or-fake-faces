@@ -32,3 +32,10 @@ def test_same_image_alone_or_in_a_batch(model):
     together = model.predict(x, verbose=0).ravel()
     alone = [model.predict(x[i:i + 1], verbose=0)[0, 0] for i in range(2)]
     np.testing.assert_allclose(together, alone, atol=1e-3)
+
+
+@pytest.mark.parametrize("name,expected", [("quiz_a.png", 0.0), ("quiz_b.png", 0.0)])
+def test_known_images(model, name, expected):
+    """quiz_b is a fake that the model misses, so 0 is the known (wrong) answer for it."""
+    p = float(model.predict(load_image(ROOT / "notebooks" / name)[None], verbose=0)[0, 0])
+    assert p == pytest.approx(expected, abs=0.02)

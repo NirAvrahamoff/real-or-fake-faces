@@ -1,0 +1,3201 @@
+source,image,p_fake
+StyleGAN2,face (1035).jpg,0.9726
+StyleGAN2,face (1039).jpg,5e-05
+StyleGAN2,face (1040).jpg,0.72288
+StyleGAN2,face (1044).jpg,0.23387
+StyleGAN2,face (1051).jpg,0.02034
+StyleGAN2,face (1056).jpg,0.01431
+StyleGAN2,face (1057).jpg,0.0
+StyleGAN2,face (1062).jpg,0.06709
+StyleGAN2,face (1064).jpg,0.01346
+StyleGAN2,face (1074).jpg,0.00126
+StyleGAN2,face (1079).jpg,0.98981
+StyleGAN2,face (1092).jpg,0.59714
+StyleGAN2,face (1100).jpg,0.00708
+StyleGAN2,face (1102).jpg,0.10015
+StyleGAN2,face (1112).jpg,1e-04
+StyleGAN2,face (1120).jpg,0.91703
+StyleGAN2,face (1123).jpg,0.00118
+StyleGAN2,face (1127).jpg,1e-05
+StyleGAN2,face (1134).jpg,0.0
+StyleGAN2,face (1146).jpg,1e-05
+StyleGAN2,face (1155).jpg,0.44631
+StyleGAN2,face (1174).jpg,0.56227
+StyleGAN2,face (1175).jpg,0.71128
+StyleGAN2,face (118).jpg,0.00325
+StyleGAN2,face (1180).jpg,0.01561
+StyleGAN2,face (1183).jpg,0.0511
+StyleGAN2,face (1194).jpg,0.09006
+StyleGAN2,face (1203).jpg,0.11982
+StyleGAN2,face (1204).jpg,0.00184
+StyleGAN2,face (1205).jpg,0.16293
+StyleGAN2,face (122).jpg,1e-04
+StyleGAN2,face (1244).jpg,0.06036
+StyleGAN2,face (1248).jpg,0.00202
+StyleGAN2,face (1260).jpg,0.16954
+StyleGAN2,face (1276).jpg,0.72396
+StyleGAN2,face (1296).jpg,0.00051
+StyleGAN2,face (1303).jpg,0.33674
+StyleGAN2,face (1310).jpg,0.1199
+StyleGAN2,face (1313).jpg,0.99986
+StyleGAN2,face (1335).jpg,0.00837
+StyleGAN2,face (1346).jpg,0.0759
+StyleGAN2,face (1363).jpg,0.00179
+StyleGAN2,face (1364).jpg,0.00365
+StyleGAN2,face (1365).jpg,0.00348
+StyleGAN2,face (1367).jpg,0.00012
+StyleGAN2,face (1370).jpg,0.00215
+StyleGAN2,face (1379).jpg,0.40048
+StyleGAN2,face (1395).jpg,0.99988
+StyleGAN2,face (1411).jpg,2e-05
+StyleGAN2,face (1425).jpg,9e-05
+StyleGAN2,face (1435).jpg,0.12315
+StyleGAN2,face (1445).jpg,4e-05
+StyleGAN2,face (1459).jpg,0.0115
+StyleGAN2,face (1462).jpg,0.0
+StyleGAN2,face (1466).jpg,0.06752
+StyleGAN2,face (1472).jpg,0.01017
+StyleGAN2,face (1488).jpg,0.00747
+StyleGAN2,face (1491).jpg,0.00388
+StyleGAN2,face (1494).jpg,0.00061
+StyleGAN2,face (1503).jpg,0.58794
+StyleGAN2,face (1514).jpg,0.99946
+StyleGAN2,face (1516).jpg,0.018
+StyleGAN2,face (1527).jpg,0.14987
+StyleGAN2,face (1537).jpg,0.8266
+StyleGAN2,face (1554).jpg,0.12461
+StyleGAN2,face (1556).jpg,0.98803
+StyleGAN2,face (1586).jpg,0.00105
+StyleGAN2,face (1605).jpg,0.76854
+StyleGAN2,face (1609).jpg,0.68458
+StyleGAN2,face (1613).jpg,0.00503
+StyleGAN2,face (1632).jpg,0.82962
+StyleGAN2,face (1633).jpg,0.55451
+StyleGAN2,face (164).jpg,0.14009
+StyleGAN2,face (1669).jpg,0.45063
+StyleGAN2,face (1672).jpg,0.60592
+StyleGAN2,face (1676).jpg,0.99197
+StyleGAN2,face (1678).jpg,0.32201
+StyleGAN2,face (1683).jpg,0.63461
+StyleGAN2,face (1684).jpg,0.01796
+StyleGAN2,face (1698).jpg,0.02587
+StyleGAN2,face (1702).jpg,0.72964
+StyleGAN2,face (1705).jpg,0.56959
+StyleGAN2,face (1709).jpg,0.04854
+StyleGAN2,face (1717).jpg,0.96538
+StyleGAN2,face (1723).jpg,0.06703
+StyleGAN2,face (1724).jpg,0.12164
+StyleGAN2,face (1728).jpg,0.02029
+StyleGAN2,face (1738).jpg,0.0
+StyleGAN2,face (1742).jpg,0.99353
+StyleGAN2,face (1745).jpg,0.47625
+StyleGAN2,face (1746).jpg,0.91391
+StyleGAN2,face (1747).jpg,0.19628
+StyleGAN2,face (1748).jpg,0.0004
+StyleGAN2,face (1766).jpg,0.48958
+StyleGAN2,face (1767).jpg,0.0003
+StyleGAN2,face (1774).jpg,0.06899
+StyleGAN2,face (1776).jpg,0.47412
+StyleGAN2,face (1779).jpg,0.00409
+StyleGAN2,face (178).jpg,0.05794
+StyleGAN2,face (1784).jpg,0.00931
+StyleGAN2,face (1798).jpg,0.00566
+StyleGAN2,face (1807).jpg,0.37772
+StyleGAN2,face (1809).jpg,0.03306
+StyleGAN2,face (1815).jpg,0.00045
+StyleGAN2,face (1821).jpg,0.0032
+StyleGAN2,face (1833).jpg,0.55711
+StyleGAN2,face (1834).jpg,0.1463
+StyleGAN2,face (1839).jpg,0.00941
+StyleGAN2,face (1853).jpg,0.00017
+StyleGAN2,face (1854).jpg,2e-05
+StyleGAN2,face (1868).jpg,0.02209
+StyleGAN2,face (1879).jpg,0.99594
+StyleGAN2,face (1880).jpg,0.02535
+StyleGAN2,face (1886).jpg,0.01415
+StyleGAN2,face (1898).jpg,0.90862
+StyleGAN2,face (1907).jpg,0.00051
+StyleGAN2,face (1915).jpg,0.00033
+StyleGAN2,face (1917).jpg,0.00018
+StyleGAN2,face (1938).jpg,0.50366
+StyleGAN2,face (1948).jpg,0.34446
+StyleGAN2,face (1951).jpg,0.0
+StyleGAN2,face (1952).jpg,0.54482
+StyleGAN2,face (1967).jpg,0.00106
+StyleGAN2,face (1970).jpg,0.02764
+StyleGAN2,face (1986).jpg,0.35618
+StyleGAN2,face (1990).jpg,0.87264
+StyleGAN2,face (20).jpg,0.0008
+StyleGAN2,face (2005).jpg,0.98978
+StyleGAN2,face (201).jpg,9e-05
+StyleGAN2,face (2011).jpg,0.36855
+StyleGAN2,face (2012).jpg,0.03731
+StyleGAN2,face (2016).jpg,0.28368
+StyleGAN2,face (2019).jpg,0.14152
+StyleGAN2,face (2020).jpg,0.02667
+StyleGAN2,face (2023).jpg,0.8478
+StyleGAN2,face (2030).jpg,0.00024
+StyleGAN2,face (2032).jpg,0.0273
+StyleGAN2,face (2040).jpg,0.75976
+StyleGAN2,face (2047).jpg,0.70205
+StyleGAN2,face (2053).jpg,1e-05
+StyleGAN2,face (2056).jpg,0.92471
+StyleGAN2,face (2072).jpg,4e-05
+StyleGAN2,face (2083).jpg,0.99222
+StyleGAN2,face (2084).jpg,0.00287
+StyleGAN2,face (2088).jpg,0.0019
+StyleGAN2,face (2095).jpg,0.47661
+StyleGAN2,face (2096).jpg,0.99875
+StyleGAN2,face (2100).jpg,0.00015
+StyleGAN2,face (2114).jpg,1e-05
+StyleGAN2,face (2116).jpg,0.05536
+StyleGAN2,face (2120).jpg,0.9712
+StyleGAN2,face (2127).jpg,0.97257
+StyleGAN2,face (2129).jpg,0.00743
+StyleGAN2,face (2133).jpg,0.42144
+StyleGAN2,face (2135).jpg,0.01614
+StyleGAN2,face (2144).jpg,8e-05
+StyleGAN2,face (2155).jpg,0.18006
+StyleGAN2,face (2165).jpg,0.09642
+StyleGAN2,face (2168).jpg,0.99421
+StyleGAN2,face (2171).jpg,0.0
+StyleGAN2,face (2172).jpg,2e-05
+StyleGAN2,face (2178).jpg,0.89913
+StyleGAN2,face (218).jpg,0.0156
+StyleGAN2,face (2187).jpg,0.5125
+StyleGAN2,face (2188).jpg,0.23967
+StyleGAN2,face (220).jpg,0.10076
+StyleGAN2,face (2202).jpg,3e-05
+StyleGAN2,face (2220).jpg,0.02108
+StyleGAN2,face (2224).jpg,0.00016
+StyleGAN2,face (2226).jpg,0.81308
+StyleGAN2,face (223).jpg,0.79495
+StyleGAN2,face (2231).jpg,0.07262
+StyleGAN2,face (2235).jpg,0.00023
+StyleGAN2,face (2243).jpg,0.87837
+StyleGAN2,face (2255).jpg,0.99927
+StyleGAN2,face (2262).jpg,0.00318
+StyleGAN2,face (2265).jpg,5e-05
+StyleGAN2,face (2273).jpg,0.01072
+StyleGAN2,face (2275).jpg,0.96097
+StyleGAN2,face (228).jpg,0.41716
+StyleGAN2,face (2286).jpg,0.05288
+StyleGAN2,face (2296).jpg,0.01891
+StyleGAN2,face (2297).jpg,0.97532
+StyleGAN2,face (2298).jpg,0.86562
+StyleGAN2,face (2303).jpg,0.6466
+StyleGAN2,face (2309).jpg,0.00649
+StyleGAN2,face (2310).jpg,0.00139
+StyleGAN2,face (2338).jpg,0.56178
+StyleGAN2,face (2339).jpg,0.87026
+StyleGAN2,face (2342).jpg,0.95263
+StyleGAN2,face (2347).jpg,0.11404
+StyleGAN2,face (235).jpg,0.02212
+StyleGAN2,face (2351).jpg,0.55329
+StyleGAN2,face (2356).jpg,0.1586
+StyleGAN2,face (2379).jpg,0.99955
+StyleGAN2,face (2385).jpg,0.00761
+StyleGAN2,face (2386).jpg,0.88723
+StyleGAN2,face (2395).jpg,0.20961
+StyleGAN2,face (2422).jpg,1e-05
+StyleGAN2,face (2429).jpg,0.99999
+StyleGAN2,face (2430).jpg,0.00201
+StyleGAN2,face (2439).jpg,0.00014
+StyleGAN2,face (2440).jpg,0.00015
+StyleGAN2,face (2443).jpg,0.75503
+StyleGAN2,face (245).jpg,0.95558
+StyleGAN2,face (2456).jpg,0.0003
+StyleGAN2,face (246).jpg,0.00011
+StyleGAN2,face (2463).jpg,0.00425
+StyleGAN2,face (247).jpg,0.00366
+StyleGAN2,face (2478).jpg,0.00626
+StyleGAN2,face (2482).jpg,0.00167
+StyleGAN2,face (25).jpg,0.09631
+StyleGAN2,face (2507).jpg,0.76745
+StyleGAN2,face (2508).jpg,0.08575
+StyleGAN2,face (2509).jpg,0.80697
+StyleGAN2,face (2523).jpg,0.43772
+StyleGAN2,face (2525).jpg,0.18043
+StyleGAN2,face (2526).jpg,0.99143
+StyleGAN2,face (2528).jpg,0.00382
+StyleGAN2,face (2545).jpg,0.0201
+StyleGAN2,face (2548).jpg,0.00053
+StyleGAN2,face (2588).jpg,0.05881
+StyleGAN2,face (2591).jpg,0.00015
+StyleGAN2,face (2596).jpg,0.09354
+StyleGAN2,face (2599).jpg,0.00019
+StyleGAN2,face (2607).jpg,0.12214
+StyleGAN2,face (262).jpg,0.28755
+StyleGAN2,face (2632).jpg,0.00692
+StyleGAN2,face (2638).jpg,0.10324
+StyleGAN2,face (2653).jpg,0.14368
+StyleGAN2,face (2661).jpg,0.17218
+StyleGAN2,face (2678).jpg,1e-05
+StyleGAN2,face (2712).jpg,0.99886
+StyleGAN2,face (2713).jpg,0.02923
+StyleGAN2,face (2714).jpg,0.03765
+StyleGAN2,face (2715).jpg,0.75558
+StyleGAN2,face (2718).jpg,0.99995
+StyleGAN2,face (2720).jpg,0.62046
+StyleGAN2,face (2729).jpg,0.00698
+StyleGAN2,face (2730).jpg,0.99976
+StyleGAN2,face (2750).jpg,0.0857
+StyleGAN2,face (2778).jpg,0.0007
+StyleGAN2,face (2781).jpg,0.99874
+StyleGAN2,face (280).jpg,0.00185
+StyleGAN2,face (2806).jpg,0.0
+StyleGAN2,face (2836).jpg,0.0
+StyleGAN2,face (2851).jpg,5e-05
+StyleGAN2,face (2878).jpg,0.00026
+StyleGAN2,face (2885).jpg,0.07324
+StyleGAN2,face (2898).jpg,0.00011
+StyleGAN2,face (2906).jpg,0.00553
+StyleGAN2,face (2907).jpg,0.00032
+StyleGAN2,face (2911).jpg,0.71705
+StyleGAN2,face (2916).jpg,0.00244
+StyleGAN2,face (2925).jpg,0.0
+StyleGAN2,face (2936).jpg,0.99372
+StyleGAN2,face (2938).jpg,0.01815
+StyleGAN2,face (2964).jpg,0.00809
+StyleGAN2,face (2967).jpg,0.13783
+StyleGAN2,face (2977).jpg,0.00099
+StyleGAN2,face (2979).jpg,0.00372
+StyleGAN2,face (2986).jpg,4e-05
+StyleGAN2,face (299).jpg,0.6726
+StyleGAN2,face (2994).jpg,0.01631
+StyleGAN2,face (2995).jpg,0.00025
+StyleGAN2,face (3011).jpg,4e-05
+StyleGAN2,face (3020).jpg,0.0009
+StyleGAN2,face (3066).jpg,0.99939
+StyleGAN2,face (3069).jpg,0.19765
+StyleGAN2,face (3070).jpg,0.95793
+StyleGAN2,face (3080).jpg,5e-05
+StyleGAN2,face (3086).jpg,0.06654
+StyleGAN2,face (3096).jpg,2e-05
+StyleGAN2,face (31).jpg,0.00029
+StyleGAN2,face (311).jpg,0.99848
+StyleGAN2,face (3114).jpg,0.0
+StyleGAN2,face (3120).jpg,0.72711
+StyleGAN2,face (3124).jpg,0.3266
+StyleGAN2,face (3129).jpg,1e-05
+StyleGAN2,face (3148).jpg,0.06854
+StyleGAN2,face (3159).jpg,0.11272
+StyleGAN2,face (3161).jpg,0.5701
+StyleGAN2,face (3162).jpg,0.79248
+StyleGAN2,face (3165).jpg,0.00015
+StyleGAN2,face (3166).jpg,0.00316
+StyleGAN2,face (317).jpg,0.00131
+StyleGAN2,face (3178).jpg,0.07521
+StyleGAN2,face (3194).jpg,0.29262
+StyleGAN2,face (3201).jpg,0.01808
+StyleGAN2,face (3214).jpg,0.56486
+StyleGAN2,face (3218).jpg,1e-04
+StyleGAN2,face (3219).jpg,0.0019
+StyleGAN2,face (3243).jpg,0.92631
+StyleGAN2,face (3247).jpg,0.71452
+StyleGAN2,face (3249).jpg,0.00436
+StyleGAN2,face (3251).jpg,0.01082
+StyleGAN2,face (326).jpg,0.01058
+StyleGAN2,face (3288).jpg,0.00264
+StyleGAN2,face (33).jpg,0.00206
+StyleGAN2,face (3300).jpg,0.45212
+StyleGAN2,face (3308).jpg,0.0364
+StyleGAN2,face (3314).jpg,0.87017
+StyleGAN2,face (3316).jpg,0.41026
+StyleGAN2,face (3320).jpg,0.99084
+StyleGAN2,face (3322).jpg,0.06043
+StyleGAN2,face (3329).jpg,0.99997
+StyleGAN2,face (3354).jpg,0.00024
+StyleGAN2,face (3358).jpg,0.01161
+StyleGAN2,face (3366).jpg,0.00039
+StyleGAN2,face (3374).jpg,0.26912
+StyleGAN2,face (3377).jpg,0.99483
+StyleGAN2,face (3384).jpg,0.07854
+StyleGAN2,face (3386).jpg,0.00049
+StyleGAN2,face (3394).jpg,0.99959
+StyleGAN2,face (3398).jpg,0.99982
+StyleGAN2,face (3399).jpg,0.75057
+StyleGAN2,face (3417).jpg,0.84592
+StyleGAN2,face (3431).jpg,2e-05
+StyleGAN2,face (3432).jpg,0.00031
+StyleGAN2,face (3437).jpg,0.55499
+StyleGAN2,face (3439).jpg,0.96439
+StyleGAN2,face (3446).jpg,0.00123
+StyleGAN2,face (3449).jpg,0.03286
+StyleGAN2,face (3452).jpg,0.9099
+StyleGAN2,face (3453).jpg,0.28052
+StyleGAN2,face (3469).jpg,0.00657
+StyleGAN2,face (3475).jpg,0.22808
+StyleGAN2,face (3478).jpg,0.00014
+StyleGAN2,face (3491).jpg,0.01614
+StyleGAN2,face (3493).jpg,0.98283
+StyleGAN2,face (3496).jpg,0.00069
+StyleGAN2,face (35).jpg,0.00178
+StyleGAN2,face (3502).jpg,0.99778
+StyleGAN2,face (3513).jpg,0.01
+StyleGAN2,face (354).jpg,0.99876
+StyleGAN2,face (3543).jpg,0.34366
+StyleGAN2,face (3561).jpg,0.99866
+StyleGAN2,face (3580).jpg,0.00024
+StyleGAN2,face (3584).jpg,0.01143
+StyleGAN2,face (3592).jpg,1e-05
+StyleGAN2,face (3597).jpg,0.58493
+StyleGAN2,face (3599).jpg,0.05111
+StyleGAN2,face (36).jpg,4e-05
+StyleGAN2,face (360).jpg,0.00894
+StyleGAN2,face (3601).jpg,0.19384
+StyleGAN2,face (3602).jpg,0.90883
+StyleGAN2,face (3619).jpg,0.2021
+StyleGAN2,face (3624).jpg,0.0009
+StyleGAN2,face (363).jpg,0.00124
+StyleGAN2,face (3630).jpg,0.0005
+StyleGAN2,face (3646).jpg,0.01827
+StyleGAN2,face (3667).jpg,0.99716
+StyleGAN2,face (367).jpg,0.46868
+StyleGAN2,face (368).jpg,0.00045
+StyleGAN2,face (3682).jpg,1.0
+StyleGAN2,face (3690).jpg,0.00234
+StyleGAN2,face (3694).jpg,1e-05
+StyleGAN2,face (3703).jpg,2e-05
+StyleGAN2,face (3705).jpg,0.00057
+StyleGAN2,face (3717).jpg,0.17847
+StyleGAN2,face (3723).jpg,0.98523
+StyleGAN2,face (3724).jpg,0.31947
+StyleGAN2,face (3727).jpg,0.39855
+StyleGAN2,face (3737).jpg,8e-05
+StyleGAN2,face (3751).jpg,0.07506
+StyleGAN2,face (3756).jpg,0.77556
+StyleGAN2,face (3761).jpg,0.001
+StyleGAN2,face (3766).jpg,0.00105
+StyleGAN2,face (377).jpg,0.00556
+StyleGAN2,face (3770).jpg,0.89545
+StyleGAN2,face (3772).jpg,0.00047
+StyleGAN2,face (3778).jpg,0.00194
+StyleGAN2,face (378).jpg,0.52313
+StyleGAN2,face (3784).jpg,0.0511
+StyleGAN2,face (3786).jpg,0.00037
+StyleGAN2,face (3788).jpg,0.0
+StyleGAN2,face (3813).jpg,0.00033
+StyleGAN2,face (3822).jpg,0.48338
+StyleGAN2,face (3834).jpg,0.00615
+StyleGAN2,face (3856).jpg,0.0227
+StyleGAN2,face (3861).jpg,0.80198
+StyleGAN2,face (3891).jpg,1e-05
+StyleGAN2,face (3916).jpg,0.99926
+StyleGAN2,face (3918).jpg,0.01147
+StyleGAN2,face (392).jpg,0.92081
+StyleGAN2,face (3935).jpg,0.96502
+StyleGAN2,face (3948).jpg,0.00349
+StyleGAN2,face (3955).jpg,0.92707
+StyleGAN2,face (3956).jpg,0.0
+StyleGAN2,face (3959).jpg,0.0152
+StyleGAN2,face (3970).jpg,2e-05
+StyleGAN2,face (3994).jpg,0.00011
+StyleGAN2,face (4010).jpg,0.0
+StyleGAN2,face (402).jpg,0.96643
+StyleGAN2,face (4029).jpg,0.99926
+StyleGAN2,face (4033).jpg,0.97872
+StyleGAN2,face (4039).jpg,0.3882
+StyleGAN2,face (4044).jpg,0.93518
+StyleGAN2,face (4072).jpg,0.13854
+StyleGAN2,face (4076).jpg,0.00845
+StyleGAN2,face (408).jpg,1e-04
+StyleGAN2,face (4092).jpg,0.02429
+StyleGAN2,face (4097).jpg,0.42373
+StyleGAN2,face (410).jpg,0.01199
+StyleGAN2,face (4109).jpg,0.80557
+StyleGAN2,face (412).jpg,0.04525
+StyleGAN2,face (4121).jpg,0.97062
+StyleGAN2,face (413).jpg,8e-05
+StyleGAN2,face (4143).jpg,1e-05
+StyleGAN2,face (4171).jpg,0.0
+StyleGAN2,face (4188).jpg,0.00106
+StyleGAN2,face (4212).jpg,0.89127
+StyleGAN2,face (4226).jpg,0.86207
+StyleGAN2,face (4232).jpg,0.00036
+StyleGAN2,face (4234).jpg,0.00248
+StyleGAN2,face (4253).jpg,0.00017
+StyleGAN2,face (4268).jpg,0.12205
+StyleGAN2,face (4269).jpg,2e-05
+StyleGAN2,face (4270).jpg,0.95791
+StyleGAN2,face (4279).jpg,1e-05
+StyleGAN2,face (4281).jpg,0.01354
+StyleGAN2,face (4289).jpg,0.857
+StyleGAN2,face (429).jpg,0.9993
+StyleGAN2,face (4291).jpg,0.00746
+StyleGAN2,face (4297).jpg,0.01905
+StyleGAN2,face (4303).jpg,0.00026
+StyleGAN2,face (4362).jpg,0.76844
+StyleGAN2,face (4371).jpg,0.04659
+StyleGAN2,face (4376).jpg,0.40123
+StyleGAN2,face (4377).jpg,0.5532
+StyleGAN2,face (4383).jpg,0.52674
+StyleGAN2,face (4403).jpg,6e-05
+StyleGAN2,face (4405).jpg,0.00797
+StyleGAN2,face (4421).jpg,0.00102
+StyleGAN2,face (4434).jpg,0.78905
+StyleGAN2,face (4442).jpg,0.00574
+StyleGAN2,face (4452).jpg,0.02419
+StyleGAN2,face (4463).jpg,0.0476
+StyleGAN2,face (4468).jpg,0.81105
+StyleGAN2,face (4472).jpg,0.96648
+StyleGAN2,face (4485).jpg,0.9991
+StyleGAN2,face (4487).jpg,0.00057
+StyleGAN2,face (4490).jpg,0.02231
+StyleGAN2,face (4500).jpg,0.52137
+StyleGAN2,face (4503).jpg,0.28446
+StyleGAN2,face (4504).jpg,0.44304
+StyleGAN2,face (451).jpg,0.21776
+StyleGAN2,face (4513).jpg,0.00012
+StyleGAN2,face (452).jpg,0.5345
+StyleGAN2,face (4526).jpg,0.99964
+StyleGAN2,face (4533).jpg,0.00698
+StyleGAN2,face (4539).jpg,0.00128
+StyleGAN2,face (4555).jpg,0.0
+StyleGAN2,face (4565).jpg,0.00026
+StyleGAN2,face (4566).jpg,0.00031
+StyleGAN2,face (457).jpg,0.91409
+StyleGAN2,face (4575).jpg,0.22208
+StyleGAN2,face (4581).jpg,0.00153
+StyleGAN2,face (4582).jpg,0.06934
+StyleGAN2,face (4584).jpg,0.01337
+StyleGAN2,face (4586).jpg,0.02717
+StyleGAN2,face (4596).jpg,0.36446
+StyleGAN2,face (4597).jpg,0.03583
+StyleGAN2,face (4598).jpg,0.98289
+StyleGAN2,face (4599).jpg,0.50126
+StyleGAN2,face (4600).jpg,0.02456
+StyleGAN2,face (4608).jpg,0.00022
+StyleGAN2,face (4618).jpg,4e-05
+StyleGAN2,face (4626).jpg,0.1244
+StyleGAN2,face (4635).jpg,4e-05
+StyleGAN2,face (4638).jpg,0.25667
+StyleGAN2,face (4643).jpg,1.0
+StyleGAN2,face (4653).jpg,8e-05
+StyleGAN2,face (4667).jpg,0.39786
+StyleGAN2,face (4669).jpg,0.01698
+StyleGAN2,face (4670).jpg,0.0
+StyleGAN2,face (4671).jpg,0.04165
+StyleGAN2,face (4674).jpg,0.0
+StyleGAN2,face (4687).jpg,0.13042
+StyleGAN2,face (4690).jpg,0.00074
+StyleGAN2,face (4697).jpg,0.46899
+StyleGAN2,face (4704).jpg,1.0
+StyleGAN2,face (4709).jpg,0.80088
+StyleGAN2,face (4714).jpg,0.53436
+StyleGAN2,face (4720).jpg,0.99969
+StyleGAN2,face (4727).jpg,0.00054
+StyleGAN2,face (4738).jpg,0.61966
+StyleGAN2,face (4747).jpg,0.99015
+StyleGAN2,face (4754).jpg,0.91516
+StyleGAN2,face (4756).jpg,0.03002
+StyleGAN2,face (4757).jpg,0.88514
+StyleGAN2,face (4767).jpg,8e-05
+StyleGAN2,face (4770).jpg,0.22482
+StyleGAN2,face (4772).jpg,0.00447
+StyleGAN2,face (4773).jpg,0.72352
+StyleGAN2,face (479).jpg,0.68726
+StyleGAN2,face (4791).jpg,0.22008
+StyleGAN2,face (4792).jpg,0.99922
+StyleGAN2,face (4793).jpg,0.06895
+StyleGAN2,face (4805).jpg,0.0337
+StyleGAN2,face (4811).jpg,0.29761
+StyleGAN2,face (4819).jpg,3e-05
+StyleGAN2,face (485).jpg,0.33748
+StyleGAN2,face (4855).jpg,0.74529
+StyleGAN2,face (4857).jpg,0.09039
+StyleGAN2,face (4859).jpg,0.00039
+StyleGAN2,face (4863).jpg,0.08217
+StyleGAN2,face (4869).jpg,0.97915
+StyleGAN2,face (4876).jpg,0.99993
+StyleGAN2,face (4891).jpg,0.9463
+StyleGAN2,face (4898).jpg,0.25471
+StyleGAN2,face (4900).jpg,0.00037
+StyleGAN2,face (4905).jpg,0.96022
+StyleGAN2,face (491).jpg,0.01791
+StyleGAN2,face (4911).jpg,0.03425
+StyleGAN2,face (492).jpg,0.1449
+StyleGAN2,face (4929).jpg,0.0215
+StyleGAN2,face (4950).jpg,0.21993
+StyleGAN2,face (4956).jpg,5e-05
+StyleGAN2,face (4960).jpg,0.09263
+StyleGAN2,face (4961).jpg,0.00556
+StyleGAN2,face (4968).jpg,0.00138
+StyleGAN2,face (4977).jpg,0.06682
+StyleGAN2,face (4979).jpg,4e-05
+StyleGAN2,face (4981).jpg,0.7754
+StyleGAN2,face (4997).jpg,0.99875
+StyleGAN2,face (4998).jpg,0.95979
+StyleGAN2,face (4999).jpg,0.98985
+StyleGAN2,face (50).jpg,0.00133
+StyleGAN2,face (500).jpg,0.06043
+StyleGAN2,face (5009).jpg,0.78685
+StyleGAN2,face (5012).jpg,0.96217
+StyleGAN2,face (5016).jpg,0.33127
+StyleGAN2,face (5035).jpg,0.68214
+StyleGAN2,face (5038).jpg,0.45222
+StyleGAN2,face (5041).jpg,0.00011
+StyleGAN2,face (5045).jpg,0.39872
+StyleGAN2,face (5053).jpg,0.99897
+StyleGAN2,face (5060).jpg,0.00019
+StyleGAN2,face (5062).jpg,0.0002
+StyleGAN2,face (5077).jpg,5e-05
+StyleGAN2,face (5113).jpg,0.4407
+StyleGAN2,face (5117).jpg,0.00113
+StyleGAN2,face (5125).jpg,0.13467
+StyleGAN2,face (5137).jpg,0.01822
+StyleGAN2,face (5143).jpg,0.0
+StyleGAN2,face (5145).jpg,0.48105
+StyleGAN2,face (5147).jpg,0.00045
+StyleGAN2,face (5150).jpg,0.04287
+StyleGAN2,face (516).jpg,0.31518
+StyleGAN2,face (5163).jpg,0.08756
+StyleGAN2,face (5171).jpg,0.89819
+StyleGAN2,face (5176).jpg,0.00089
+StyleGAN2,face (5187).jpg,0.0
+StyleGAN2,face (5190).jpg,0.00143
+StyleGAN2,face (5204).jpg,0.9997
+StyleGAN2,face (5218).jpg,0.0016
+StyleGAN2,face (5227).jpg,0.99896
+StyleGAN2,face (5237).jpg,4e-05
+StyleGAN2,face (5250).jpg,0.00241
+StyleGAN2,face (5264).jpg,0.89848
+StyleGAN2,face (5269).jpg,0.9991
+StyleGAN2,face (5275).jpg,1e-04
+StyleGAN2,face (5277).jpg,0.20573
+StyleGAN2,face (5302).jpg,0.03619
+StyleGAN2,face (5309).jpg,0.41294
+StyleGAN2,face (5321).jpg,0.11212
+StyleGAN2,face (5325).jpg,0.51398
+StyleGAN2,face (533).jpg,0.00033
+StyleGAN2,face (5342).jpg,5e-05
+StyleGAN2,face (5345).jpg,0.00062
+StyleGAN2,face (5355).jpg,0.0084
+StyleGAN2,face (5363).jpg,0.87003
+StyleGAN2,face (538).jpg,0.00301
+StyleGAN2,face (5382).jpg,0.00039
+StyleGAN2,face (5393).jpg,0.00533
+StyleGAN2,face (5398).jpg,0.83264
+StyleGAN2,face (5409).jpg,0.11081
+StyleGAN2,face (5422).jpg,1e-05
+StyleGAN2,face (5423).jpg,0.19641
+StyleGAN2,face (5425).jpg,0.99888
+StyleGAN2,face (5432).jpg,0.03778
+StyleGAN2,face (5433).jpg,0.14494
+StyleGAN2,face (5434).jpg,0.00022
+StyleGAN2,face (5436).jpg,0.11835
+StyleGAN2,face (5438).jpg,0.99991
+StyleGAN2,face (544).jpg,0.02937
+StyleGAN2,face (5444).jpg,0.00043
+StyleGAN2,face (5445).jpg,5e-05
+StyleGAN2,face (5449).jpg,0.39893
+StyleGAN2,face (5452).jpg,0.00753
+StyleGAN2,face (5461).jpg,0.99746
+StyleGAN2,face (5462).jpg,0.88455
+StyleGAN2,face (5466).jpg,0.96211
+StyleGAN2,face (5479).jpg,0.93371
+StyleGAN2,face (5481).jpg,0.04435
+StyleGAN2,face (5484).jpg,0.00305
+StyleGAN2,face (5496).jpg,0.6136
+StyleGAN2,face (5499).jpg,0.0005
+StyleGAN2,face (5508).jpg,0.095
+StyleGAN2,face (551).jpg,0.0
+StyleGAN2,face (5510).jpg,0.6966
+StyleGAN2,face (5521).jpg,0.00458
+StyleGAN2,face (5526).jpg,0.58692
+StyleGAN2,face (5528).jpg,0.29325
+StyleGAN2,face (5529).jpg,0.17822
+StyleGAN2,face (553).jpg,0.00254
+StyleGAN2,face (5532).jpg,0.03573
+StyleGAN2,face (5541).jpg,0.00704
+StyleGAN2,face (5547).jpg,0.99852
+StyleGAN2,face (5551).jpg,0.01817
+StyleGAN2,face (5561).jpg,0.01904
+StyleGAN2,face (5576).jpg,0.99338
+StyleGAN2,face (5582).jpg,0.47105
+StyleGAN2,face (5605).jpg,0.80265
+StyleGAN2,face (5612).jpg,0.02751
+StyleGAN2,face (5625).jpg,1e-04
+StyleGAN2,face (563).jpg,0.82517
+StyleGAN2,face (5655).jpg,0.04994
+StyleGAN2,face (5658).jpg,0.89186
+StyleGAN2,face (5664).jpg,0.99368
+StyleGAN2,face (5688).jpg,0.15705
+StyleGAN2,face (5690).jpg,0.38665
+StyleGAN2,face (5694).jpg,0.01087
+StyleGAN2,face (5697).jpg,0.90041
+StyleGAN2,face (57).jpg,0.87746
+StyleGAN2,face (5703).jpg,0.02892
+StyleGAN2,face (5719).jpg,0.02217
+StyleGAN2,face (5727).jpg,0.98982
+StyleGAN2,face (5729).jpg,0.00451
+StyleGAN2,face (5737).jpg,0.01561
+StyleGAN2,face (5740).jpg,0.00212
+StyleGAN2,face (5745).jpg,0.99895
+StyleGAN2,face (5747).jpg,0.66464
+StyleGAN2,face (5754).jpg,0.00875
+StyleGAN2,face (5761).jpg,0.16762
+StyleGAN2,face (5764).jpg,0.10862
+StyleGAN2,face (578).jpg,0.0002
+StyleGAN2,face (5804).jpg,0.01171
+StyleGAN2,face (5805).jpg,0.23238
+StyleGAN2,face (5810).jpg,0.00012
+StyleGAN2,face (5811).jpg,1e-05
+StyleGAN2,face (5815).jpg,0.00154
+StyleGAN2,face (5821).jpg,0.04111
+StyleGAN2,face (5828).jpg,0.26139
+StyleGAN2,face (5836).jpg,0.03449
+StyleGAN2,face (5839).jpg,5e-05
+StyleGAN2,face (5887).jpg,0.95434
+StyleGAN2,face (5888).jpg,0.72378
+StyleGAN2,face (5901).jpg,0.00024
+StyleGAN2,face (5914).jpg,0.02127
+StyleGAN2,face (5934).jpg,0.17413
+StyleGAN2,face (5941).jpg,0.00081
+StyleGAN2,face (5947).jpg,7e-05
+StyleGAN2,face (5959).jpg,0.22218
+StyleGAN2,face (596).jpg,0.27759
+StyleGAN2,face (5961).jpg,0.09825
+StyleGAN2,face (5968).jpg,0.00275
+StyleGAN2,face (5974).jpg,0.99271
+StyleGAN2,face (5987).jpg,0.00344
+StyleGAN2,face (5989).jpg,0.86495
+StyleGAN2,face (5997).jpg,0.0161
+StyleGAN2,face (6011).jpg,0.02632
+StyleGAN2,face (6013).jpg,0.1566
+StyleGAN2,face (6021).jpg,0.94776
+StyleGAN2,face (6025).jpg,0.00154
+StyleGAN2,face (6030).jpg,5e-05
+StyleGAN2,face (6031).jpg,0.00364
+StyleGAN2,face (6033).jpg,1e-05
+StyleGAN2,face (6049).jpg,7e-05
+StyleGAN2,face (6053).jpg,0.01516
+StyleGAN2,face (6056).jpg,0.00059
+StyleGAN2,face (6062).jpg,0.01556
+StyleGAN2,face (6076).jpg,0.0428
+StyleGAN2,face (6080).jpg,0.02834
+StyleGAN2,face (6086).jpg,2e-05
+StyleGAN2,face (6087).jpg,0.19781
+StyleGAN2,face (6088).jpg,0.00011
+StyleGAN2,face (6090).jpg,0.01214
+StyleGAN2,face (610).jpg,0.99954
+StyleGAN2,face (6103).jpg,0.10091
+StyleGAN2,face (6104).jpg,0.00027
+StyleGAN2,face (6111).jpg,0.00091
+StyleGAN2,face (6124).jpg,0.74033
+StyleGAN2,face (6158).jpg,8e-05
+StyleGAN2,face (6163).jpg,2e-05
+StyleGAN2,face (6172).jpg,0.47592
+StyleGAN2,face (6179).jpg,0.00052
+StyleGAN2,face (6200).jpg,0.77141
+StyleGAN2,face (6209).jpg,0.19449
+StyleGAN2,face (6212).jpg,0.76324
+StyleGAN2,face (6221).jpg,0.00021
+StyleGAN2,face (6224).jpg,0.11011
+StyleGAN2,face (6241).jpg,0.90864
+StyleGAN2,face (6248).jpg,0.00938
+StyleGAN2,face (625).jpg,3e-05
+StyleGAN2,face (6256).jpg,0.00715
+StyleGAN2,face (6262).jpg,0.47935
+StyleGAN2,face (6269).jpg,4e-05
+StyleGAN2,face (6275).jpg,0.02001
+StyleGAN2,face (6276).jpg,0.01552
+StyleGAN2,face (6281).jpg,0.96147
+StyleGAN2,face (629).jpg,0.99118
+StyleGAN2,face (6298).jpg,0.00049
+StyleGAN2,face (6312).jpg,0.0544
+StyleGAN2,face (6316).jpg,0.01068
+StyleGAN2,face (6320).jpg,0.00019
+StyleGAN2,face (6323).jpg,0.00379
+StyleGAN2,face (6339).jpg,0.00133
+StyleGAN2,face (6344).jpg,0.2741
+StyleGAN2,face (6351).jpg,7e-05
+StyleGAN2,face (6353).jpg,0.2068
+StyleGAN2,face (6367).jpg,0.00263
+StyleGAN2,face (637).jpg,0.41214
+StyleGAN2,face (6374).jpg,0.00963
+StyleGAN2,face (6380).jpg,0.9498
+StyleGAN2,face (6382).jpg,0.00292
+StyleGAN2,face (6385).jpg,0.99998
+StyleGAN2,face (6386).jpg,1e-05
+StyleGAN2,face (6397).jpg,0.00166
+StyleGAN2,face (6404).jpg,0.86363
+StyleGAN2,face (6406).jpg,0.08731
+StyleGAN2,face (6410).jpg,0.99811
+StyleGAN2,face (6418).jpg,0.00235
+StyleGAN2,face (6421).jpg,0.16955
+StyleGAN2,face (6432).jpg,0.90774
+StyleGAN2,face (6436).jpg,0.00128
+StyleGAN2,face (6444).jpg,0.02002
+StyleGAN2,face (6447).jpg,0.00108
+StyleGAN2,face (6448).jpg,0.97829
+StyleGAN2,face (6451).jpg,0.91794
+StyleGAN2,face (6469).jpg,0.005
+StyleGAN2,face (6472).jpg,3e-05
+StyleGAN2,face (6475).jpg,0.00989
+StyleGAN2,face (6476).jpg,0.0039
+StyleGAN2,face (6480).jpg,0.87402
+StyleGAN2,face (65).jpg,0.01377
+StyleGAN2,face (6501).jpg,0.00277
+StyleGAN2,face (6505).jpg,0.0
+StyleGAN2,face (651).jpg,0.0
+StyleGAN2,face (6513).jpg,0.62399
+StyleGAN2,face (6518).jpg,7e-05
+StyleGAN2,face (6527).jpg,0.23224
+StyleGAN2,face (6538).jpg,0.00455
+StyleGAN2,face (6554).jpg,0.02897
+StyleGAN2,face (6560).jpg,0.01921
+StyleGAN2,face (6570).jpg,0.01364
+StyleGAN2,face (6586).jpg,0.99492
+StyleGAN2,face (6601).jpg,0.76763
+StyleGAN2,face (6606).jpg,0.98922
+StyleGAN2,face (6613).jpg,0.0584
+StyleGAN2,face (6615).jpg,0.00417
+StyleGAN2,face (6617).jpg,0.31328
+StyleGAN2,face (6625).jpg,0.99816
+StyleGAN2,face (6629).jpg,0.83092
+StyleGAN2,face (6630).jpg,0.96107
+StyleGAN2,face (664).jpg,0.99348
+StyleGAN2,face (6649).jpg,0.42581
+StyleGAN2,face (6656).jpg,1e-04
+StyleGAN2,face (6674).jpg,0.99267
+StyleGAN2,face (6678).jpg,0.00029
+StyleGAN2,face (6679).jpg,1e-05
+StyleGAN2,face (6681).jpg,1.0
+StyleGAN2,face (6684).jpg,2e-05
+StyleGAN2,face (6687).jpg,0.99999
+StyleGAN2,face (6689).jpg,0.39105
+StyleGAN2,face (6692).jpg,0.00104
+StyleGAN2,face (6702).jpg,0.00697
+StyleGAN2,face (6714).jpg,1e-05
+StyleGAN2,face (6732).jpg,0.44612
+StyleGAN2,face (6747).jpg,0.0
+StyleGAN2,face (6748).jpg,0.00489
+StyleGAN2,face (675).jpg,0.07519
+StyleGAN2,face (6750).jpg,0.00073
+StyleGAN2,face (6779).jpg,0.01619
+StyleGAN2,face (6780).jpg,0.80918
+StyleGAN2,face (6789).jpg,0.40027
+StyleGAN2,face (680).jpg,0.36614
+StyleGAN2,face (6800).jpg,0.03394
+StyleGAN2,face (6802).jpg,0.03038
+StyleGAN2,face (6809).jpg,0.0002
+StyleGAN2,face (681).jpg,0.00482
+StyleGAN2,face (682).jpg,0.99759
+StyleGAN2,face (6820).jpg,0.00171
+StyleGAN2,face (6836).jpg,0.00276
+StyleGAN2,face (6847).jpg,0.00034
+StyleGAN2,face (6884).jpg,0.62731
+StyleGAN2,face (6905).jpg,0.0527
+StyleGAN2,face (6906).jpg,0.06321
+StyleGAN2,face (6908).jpg,0.4367
+StyleGAN2,face (6911).jpg,0.03337
+StyleGAN2,face (6925).jpg,0.25601
+StyleGAN2,face (6928).jpg,1.0
+StyleGAN2,face (6943).jpg,0.01389
+StyleGAN2,face (6946).jpg,0.947
+StyleGAN2,face (6951).jpg,0.01004
+StyleGAN2,face (6964).jpg,0.00106
+StyleGAN2,face (6978).jpg,0.00437
+StyleGAN2,face (6983).jpg,0.01955
+StyleGAN2,face (7013).jpg,0.92428
+StyleGAN2,face (7016).jpg,0.96525
+StyleGAN2,face (7021).jpg,0.11028
+StyleGAN2,face (7037).jpg,0.02344
+StyleGAN2,face (7041).jpg,0.40354
+StyleGAN2,face (7058).jpg,0.00247
+StyleGAN2,face (7059).jpg,0.0002
+StyleGAN2,face (7069).jpg,0.94843
+StyleGAN2,face (7089).jpg,0.05239
+StyleGAN2,face (7114).jpg,1e-04
+StyleGAN2,face (7124).jpg,0.99917
+StyleGAN2,face (7127).jpg,0.00034
+StyleGAN2,face (7130).jpg,0.00084
+StyleGAN2,face (7145).jpg,0.0
+StyleGAN2,face (7151).jpg,0.03369
+StyleGAN2,face (7153).jpg,0.86613
+StyleGAN2,face (7155).jpg,0.00051
+StyleGAN2,face (7156).jpg,0.01195
+StyleGAN2,face (7158).jpg,0.47666
+StyleGAN2,face (7161).jpg,0.0077
+StyleGAN2,face (7165).jpg,0.92081
+StyleGAN2,face (7169).jpg,0.20322
+StyleGAN2,face (717).jpg,0.00099
+StyleGAN2,face (7174).jpg,0.00775
+StyleGAN2,face (7178).jpg,0.07223
+StyleGAN2,face (718).jpg,0.0
+StyleGAN2,face (7183).jpg,1e-05
+StyleGAN2,face (7184).jpg,0.99967
+StyleGAN2,face (7191).jpg,0.54891
+StyleGAN2,face (7192).jpg,0.02931
+StyleGAN2,face (7214).jpg,0.15999
+StyleGAN2,face (7215).jpg,0.87627
+StyleGAN2,face (7220).jpg,0.00662
+StyleGAN2,face (7223).jpg,0.77549
+StyleGAN2,face (7227).jpg,0.99999
+StyleGAN2,face (7236).jpg,0.64672
+StyleGAN2,face (7239).jpg,0.00064
+StyleGAN2,face (724).jpg,0.23774
+StyleGAN2,face (7242).jpg,0.18074
+StyleGAN2,face (7246).jpg,0.04184
+StyleGAN2,face (7248).jpg,0.00213
+StyleGAN2,face (7255).jpg,0.17334
+StyleGAN2,face (7263).jpg,3e-05
+StyleGAN2,face (7269).jpg,0.0107
+StyleGAN2,face (7285).jpg,0.92264
+StyleGAN2,face (7291).jpg,0.00037
+StyleGAN2,face (7293).jpg,0.99978
+StyleGAN2,face (7299).jpg,0.06282
+StyleGAN2,face (7305).jpg,0.88241
+StyleGAN2,face (7309).jpg,0.0678
+StyleGAN2,face (731).jpg,0.99966
+StyleGAN2,face (7322).jpg,0.00116
+StyleGAN2,face (7328).jpg,0.29249
+StyleGAN2,face (7336).jpg,0.96903
+StyleGAN2,face (7344).jpg,0.26979
+StyleGAN2,face (7355).jpg,0.00163
+StyleGAN2,face (7366).jpg,8e-05
+StyleGAN2,face (737).jpg,0.01758
+StyleGAN2,face (7376).jpg,0.00304
+StyleGAN2,face (738).jpg,0.35863
+StyleGAN2,face (7381).jpg,0.05984
+StyleGAN2,face (7384).jpg,0.87232
+StyleGAN2,face (7389).jpg,1e-05
+StyleGAN2,face (7392).jpg,0.00326
+StyleGAN2,face (7404).jpg,0.97075
+StyleGAN2,face (7422).jpg,0.00197
+StyleGAN2,face (7423).jpg,0.0
+StyleGAN2,face (7432).jpg,0.13492
+StyleGAN2,face (7441).jpg,1.0
+StyleGAN2,face (7452).jpg,0.00143
+StyleGAN2,face (7454).jpg,0.03823
+StyleGAN2,face (746).jpg,0.9998
+StyleGAN2,face (7469).jpg,0.38236
+StyleGAN2,face (7476).jpg,0.0
+StyleGAN2,face (7484).jpg,0.9783
+StyleGAN2,face (7506).jpg,0.01238
+StyleGAN2,face (752).jpg,0.15869
+StyleGAN2,face (7523).jpg,0.00335
+StyleGAN2,face (7525).jpg,0.0
+StyleGAN2,face (7531).jpg,0.30382
+StyleGAN2,face (7532).jpg,0.00382
+StyleGAN2,face (7535).jpg,0.01221
+StyleGAN2,face (7552).jpg,0.57914
+StyleGAN2,face (7553).jpg,0.01341
+StyleGAN2,face (756).jpg,0.00293
+StyleGAN2,face (7567).jpg,0.00038
+StyleGAN2,face (7576).jpg,0.06755
+StyleGAN2,face (7577).jpg,0.01041
+StyleGAN2,face (7591).jpg,0.99914
+StyleGAN2,face (7600).jpg,0.0006
+StyleGAN2,face (7627).jpg,0.51057
+StyleGAN2,face (7628).jpg,0.93099
+StyleGAN2,face (763).jpg,0.28589
+StyleGAN2,face (7637).jpg,0.03133
+StyleGAN2,face (7640).jpg,0.00929
+StyleGAN2,face (7641).jpg,0.9989
+StyleGAN2,face (7642).jpg,0.60293
+StyleGAN2,face (7648).jpg,0.00011
+StyleGAN2,face (7654).jpg,0.89914
+StyleGAN2,face (7660).jpg,0.03974
+StyleGAN2,face (7662).jpg,0.84926
+StyleGAN2,face (7669).jpg,0.58469
+StyleGAN2,face (7671).jpg,0.56431
+StyleGAN2,face (7696).jpg,0.99996
+StyleGAN2,face (770).jpg,0.92396
+StyleGAN2,face (7701).jpg,0.07381
+StyleGAN2,face (7707).jpg,0.00583
+StyleGAN2,face (7713).jpg,0.0297
+StyleGAN2,face (7716).jpg,0.77396
+StyleGAN2,face (7718).jpg,0.0015
+StyleGAN2,face (772).jpg,0.0013
+StyleGAN2,face (7720).jpg,0.00091
+StyleGAN2,face (7721).jpg,2e-05
+StyleGAN2,face (7739).jpg,0.08123
+StyleGAN2,face (7742).jpg,0.14845
+StyleGAN2,face (7751).jpg,4e-05
+StyleGAN2,face (7752).jpg,0.00203
+StyleGAN2,face (7766).jpg,0.0
+StyleGAN2,face (7777).jpg,0.07525
+StyleGAN2,face (7788).jpg,0.00487
+StyleGAN2,face (7804).jpg,0.0
+StyleGAN2,face (7805).jpg,0.98837
+StyleGAN2,face (7809).jpg,0.05644
+StyleGAN2,face (7815).jpg,0.76699
+StyleGAN2,face (7821).jpg,0.015
+StyleGAN2,face (7823).jpg,0.0
+StyleGAN2,face (7828).jpg,0.16118
+StyleGAN2,face (7829).jpg,0.0079
+StyleGAN2,face (7834).jpg,0.10505
+StyleGAN2,face (7842).jpg,0.00058
+StyleGAN2,face (7847).jpg,0.76365
+StyleGAN2,face (7851).jpg,0.09248
+StyleGAN2,face (7854).jpg,0.0002
+StyleGAN2,face (7856).jpg,7e-05
+StyleGAN2,face (7866).jpg,0.00036
+StyleGAN2,face (7876).jpg,0.98172
+StyleGAN2,face (7881).jpg,0.09001
+StyleGAN2,face (7903).jpg,0.84743
+StyleGAN2,face (7912).jpg,0.00394
+StyleGAN2,face (7922).jpg,0.83344
+StyleGAN2,face (7940).jpg,0.00285
+StyleGAN2,face (7946).jpg,0.00495
+StyleGAN2,face (7948).jpg,0.99993
+StyleGAN2,face (7955).jpg,0.53705
+StyleGAN2,face (7956).jpg,9e-05
+StyleGAN2,face (7973).jpg,0.86856
+StyleGAN2,face (7976).jpg,0.48629
+StyleGAN2,face (7990).jpg,0.00064
+StyleGAN2,face (7995).jpg,0.0022
+StyleGAN2,face (80).jpg,0.00584
+StyleGAN2,face (802).jpg,0.0863
+StyleGAN2,face (8030).jpg,0.0582
+StyleGAN2,face (8041).jpg,0.00921
+StyleGAN2,face (8044).jpg,0.02394
+StyleGAN2,face (8047).jpg,0.02606
+StyleGAN2,face (8054).jpg,0.01913
+StyleGAN2,face (8057).jpg,0.00034
+StyleGAN2,face (8072).jpg,0.73475
+StyleGAN2,face (8086).jpg,0.29519
+StyleGAN2,face (8094).jpg,0.9627
+StyleGAN2,face (8103).jpg,0.28874
+StyleGAN2,face (811).jpg,1e-05
+StyleGAN2,face (8111).jpg,1e-05
+StyleGAN2,face (8112).jpg,0.85108
+StyleGAN2,face (8115).jpg,0.54505
+StyleGAN2,face (8116).jpg,0.1467
+StyleGAN2,face (8152).jpg,3e-05
+StyleGAN2,face (816).jpg,0.00736
+StyleGAN2,face (8171).jpg,0.08242
+StyleGAN2,face (82).jpg,0.0037
+StyleGAN2,face (8207).jpg,0.00101
+StyleGAN2,face (8208).jpg,6e-05
+StyleGAN2,face (822).jpg,0.0
+StyleGAN2,face (8225).jpg,0.04868
+StyleGAN2,face (8239).jpg,0.34416
+StyleGAN2,face (8242).jpg,0.12728
+StyleGAN2,face (8245).jpg,0.16441
+StyleGAN2,face (8246).jpg,0.30807
+StyleGAN2,face (8250).jpg,0.72133
+StyleGAN2,face (826).jpg,0.0092
+StyleGAN2,face (8274).jpg,0.00019
+StyleGAN2,face (8276).jpg,0.18162
+StyleGAN2,face (8300).jpg,0.94501
+StyleGAN2,face (8308).jpg,0.9595
+StyleGAN2,face (8309).jpg,0.49666
+StyleGAN2,face (8316).jpg,0.98829
+StyleGAN2,face (8317).jpg,0.007
+StyleGAN2,face (8324).jpg,0.03171
+StyleGAN2,face (8327).jpg,0.00331
+StyleGAN2,face (8331).jpg,0.10773
+StyleGAN2,face (8339).jpg,0.84019
+StyleGAN2,face (8341).jpg,0.00262
+StyleGAN2,face (8342).jpg,4e-05
+StyleGAN2,face (8350).jpg,0.00098
+StyleGAN2,face (8351).jpg,0.04314
+StyleGAN2,face (8358).jpg,1e-05
+StyleGAN2,face (8364).jpg,0.00465
+StyleGAN2,face (8365).jpg,0.03791
+StyleGAN2,face (8375).jpg,0.01471
+StyleGAN2,face (8376).jpg,1e-05
+StyleGAN2,face (8380).jpg,0.7224
+StyleGAN2,face (8391).jpg,2e-05
+StyleGAN2,face (84).jpg,0.40194
+StyleGAN2,face (8419).jpg,0.76696
+StyleGAN2,face (8424).jpg,0.02249
+StyleGAN2,face (8427).jpg,0.04833
+StyleGAN2,face (8434).jpg,0.00028
+StyleGAN2,face (8449).jpg,0.08374
+StyleGAN2,face (8465).jpg,0.00012
+StyleGAN2,face (8476).jpg,0.00676
+StyleGAN2,face (8488).jpg,0.00397
+StyleGAN2,face (8489).jpg,0.07271
+StyleGAN2,face (8491).jpg,0.87671
+StyleGAN2,face (8498).jpg,1e-05
+StyleGAN2,face (8503).jpg,0.9817
+StyleGAN2,face (8519).jpg,0.89111
+StyleGAN2,face (8524).jpg,0.38982
+StyleGAN2,face (8528).jpg,0.00021
+StyleGAN2,face (8540).jpg,0.11321
+StyleGAN2,face (8552).jpg,0.06488
+StyleGAN2,face (8563).jpg,0.01833
+StyleGAN2,face (8570).jpg,0.09911
+StyleGAN2,face (8587).jpg,4e-05
+StyleGAN2,face (8589).jpg,3e-05
+StyleGAN2,face (8603).jpg,0.79057
+StyleGAN2,face (8611).jpg,0.4243
+StyleGAN2,face (8612).jpg,0.01412
+StyleGAN2,face (8613).jpg,0.36272
+StyleGAN2,face (8617).jpg,2e-05
+StyleGAN2,face (8650).jpg,0.00013
+StyleGAN2,face (8661).jpg,0.65102
+StyleGAN2,face (8667).jpg,0.02491
+StyleGAN2,face (8679).jpg,0.9994
+StyleGAN2,face (8682).jpg,0.99877
+StyleGAN2,face (8686).jpg,0.0
+StyleGAN2,face (8689).jpg,0.00052
+StyleGAN2,face (8694).jpg,0.00514
+StyleGAN2,face (8696).jpg,0.44654
+StyleGAN2,face (87).jpg,0.01794
+StyleGAN2,face (8704).jpg,1.0
+StyleGAN2,face (8709).jpg,0.9998
+StyleGAN2,face (8715).jpg,0.90342
+StyleGAN2,face (8718).jpg,2e-05
+StyleGAN2,face (8723).jpg,8e-05
+StyleGAN2,face (8725).jpg,0.00235
+StyleGAN2,face (8732).jpg,0.9997
+StyleGAN2,face (8735).jpg,8e-05
+StyleGAN2,face (8750).jpg,0.00029
+StyleGAN2,face (8755).jpg,2e-05
+StyleGAN2,face (8766).jpg,0.0232
+StyleGAN2,face (8769).jpg,0.00058
+StyleGAN2,face (8772).jpg,0.72669
+StyleGAN2,face (8785).jpg,7e-05
+StyleGAN2,face (8787).jpg,0.0216
+StyleGAN2,face (8795).jpg,0.00049
+StyleGAN2,face (8803).jpg,0.00036
+StyleGAN2,face (8809).jpg,0.97334
+StyleGAN2,face (8813).jpg,0.76056
+StyleGAN2,face (8814).jpg,0.96442
+StyleGAN2,face (882).jpg,0.16406
+StyleGAN2,face (8838).jpg,0.95075
+StyleGAN2,face (8861).jpg,3e-05
+StyleGAN2,face (8867).jpg,0.23995
+StyleGAN2,face (8875).jpg,0.07657
+StyleGAN2,face (8883).jpg,0.12086
+StyleGAN2,face (889).jpg,0.00024
+StyleGAN2,face (8901).jpg,0.06048
+StyleGAN2,face (8920).jpg,0.01604
+StyleGAN2,face (8935).jpg,0.16528
+StyleGAN2,face (8939).jpg,0.00807
+StyleGAN2,face (8962).jpg,0.01677
+StyleGAN2,face (8967).jpg,0.00029
+StyleGAN2,face (8969).jpg,0.00019
+StyleGAN2,face (8972).jpg,0.01558
+StyleGAN2,face (8975).jpg,0.01103
+StyleGAN2,face (8977).jpg,0.44103
+StyleGAN2,face (8984).jpg,0.00027
+StyleGAN2,face (899).jpg,0.04352
+StyleGAN2,face (8995).jpg,0.51126
+StyleGAN2,face (9013).jpg,0.0
+StyleGAN2,face (9020).jpg,0.0
+StyleGAN2,face (9021).jpg,0.04703
+StyleGAN2,face (9030).jpg,5e-05
+StyleGAN2,face (9038).jpg,0.04259
+StyleGAN2,face (9039).jpg,0.0
+StyleGAN2,face (904).jpg,0.02206
+StyleGAN2,face (9042).jpg,0.00178
+StyleGAN2,face (9049).jpg,0.44568
+StyleGAN2,face (9054).jpg,0.36227
+StyleGAN2,face (9064).jpg,0.59613
+StyleGAN2,face (9070).jpg,0.03551
+StyleGAN2,face (9074).jpg,0.35822
+StyleGAN2,face (910).jpg,0.17095
+StyleGAN2,face (911).jpg,1e-05
+StyleGAN2,face (9121).jpg,0.89709
+StyleGAN2,face (913).jpg,0.07598
+StyleGAN2,face (9141).jpg,5e-05
+StyleGAN2,face (9149).jpg,0.00483
+StyleGAN2,face (9155).jpg,0.47756
+StyleGAN2,face (9158).jpg,0.11932
+StyleGAN2,face (9165).jpg,0.53829
+StyleGAN2,face (9166).jpg,0.00148
+StyleGAN2,face (917).jpg,0.00097
+StyleGAN2,face (9171).jpg,0.99867
+StyleGAN2,face (9173).jpg,0.05839
+StyleGAN2,face (9179).jpg,0.00118
+StyleGAN2,face (9200).jpg,0.00114
+StyleGAN2,face (9212).jpg,0.12052
+StyleGAN2,face (9222).jpg,0.39221
+StyleGAN2,face (923).jpg,0.00738
+StyleGAN2,face (9244).jpg,0.11853
+StyleGAN2,face (9257).jpg,0.99862
+StyleGAN2,face (9262).jpg,0.43467
+StyleGAN2,face (9266).jpg,1.0
+StyleGAN2,face (9269).jpg,0.95729
+StyleGAN2,face (9298).jpg,0.00028
+StyleGAN2,face (9313).jpg,0.1642
+StyleGAN2,face (9314).jpg,2e-05
+StyleGAN2,face (9316).jpg,0.95589
+StyleGAN2,face (9317).jpg,6e-05
+StyleGAN2,face (9320).jpg,1e-05
+StyleGAN2,face (9322).jpg,0.99778
+StyleGAN2,face (933).jpg,0.86915
+StyleGAN2,face (9344).jpg,0.99957
+StyleGAN2,face (9349).jpg,0.24486
+StyleGAN2,face (9356).jpg,0.05352
+StyleGAN2,face (9364).jpg,2e-05
+StyleGAN2,face (9370).jpg,0.55809
+StyleGAN2,face (94).jpg,0.01312
+StyleGAN2,face (9427).jpg,0.85893
+StyleGAN2,face (9453).jpg,0.75965
+StyleGAN2,face (9455).jpg,0.53933
+StyleGAN2,face (9463).jpg,0.00035
+StyleGAN2,face (9468).jpg,0.87007
+StyleGAN2,face (9476).jpg,0.0304
+StyleGAN2,face (9480).jpg,0.00276
+StyleGAN2,face (9481).jpg,0.96141
+StyleGAN2,face (949).jpg,0.02648
+StyleGAN2,face (9493).jpg,0.99999
+StyleGAN2,face (9494).jpg,0.00088
+StyleGAN2,face (9497).jpg,0.00014
+StyleGAN2,face (9501).jpg,2e-05
+StyleGAN2,face (9513).jpg,0.35359
+StyleGAN2,face (952).jpg,0.00135
+StyleGAN2,face (9532).jpg,1e-04
+StyleGAN2,face (9544).jpg,0.86563
+StyleGAN2,face (9549).jpg,0.60801
+StyleGAN2,face (9558).jpg,1.0
+StyleGAN2,face (956).jpg,0.01359
+StyleGAN2,face (9575).jpg,0.00704
+StyleGAN2,face (9576).jpg,0.00636
+StyleGAN2,face (9579).jpg,0.07769
+StyleGAN2,face (9587).jpg,0.33766
+StyleGAN2,face (9603).jpg,0.43869
+StyleGAN2,face (9608).jpg,7e-05
+StyleGAN2,face (9627).jpg,0.00143
+StyleGAN2,face (9630).jpg,0.16165
+StyleGAN2,face (9634).jpg,0.23584
+StyleGAN2,face (9661).jpg,0.17874
+StyleGAN2,face (9663).jpg,0.55389
+StyleGAN2,face (9667).jpg,0.0018
+StyleGAN2,face (9679).jpg,0.00789
+StyleGAN2,face (9683).jpg,2e-05
+StyleGAN2,face (9703).jpg,0.30639
+StyleGAN2,face (9711).jpg,0.00014
+StyleGAN2,face (9715).jpg,0.0
+StyleGAN2,face (9717).jpg,0.36167
+StyleGAN2,face (972).jpg,0.09648
+StyleGAN2,face (9731).jpg,0.00023
+StyleGAN2,face (9733).jpg,0.02658
+StyleGAN2,face (9739).jpg,0.83921
+StyleGAN2,face (9743).jpg,0.15217
+StyleGAN2,face (9746).jpg,0.78768
+StyleGAN2,face (9751).jpg,0.35558
+StyleGAN2,face (9757).jpg,0.03927
+StyleGAN2,face (9762).jpg,0.08474
+StyleGAN2,face (9765).jpg,0.99219
+StyleGAN2,face (9772).jpg,0.08813
+StyleGAN2,face (9778).jpg,5e-05
+StyleGAN2,face (9787).jpg,5e-05
+StyleGAN2,face (9794).jpg,0.00767
+StyleGAN2,face (9810).jpg,8e-05
+StyleGAN2,face (9815).jpg,0.00708
+StyleGAN2,face (9827).jpg,0.01791
+StyleGAN2,face (9837).jpg,0.0
+StyleGAN2,face (9844).jpg,0.57295
+StyleGAN2,face (9848).jpg,0.99991
+StyleGAN2,face (9851).jpg,0.97941
+StyleGAN2,face (9867).jpg,0.95102
+StyleGAN2,face (9868).jpg,0.39336
+StyleGAN2,face (9896).jpg,0.17439
+StyleGAN2,face (9911).jpg,0.84806
+StyleGAN2,face (9919).jpg,0.63803
+StyleGAN2,face (9934).jpg,0.95768
+StyleGAN2,face (9936).jpg,0.0
+StyleGAN2,face (9937).jpg,0.3773
+StyleGAN2,face (9943).jpg,0.99664
+StyleGAN2,face (9956).jpg,0.14253
+StyleGAN2,face (9963).jpg,0.02707
+StyleGAN2,face (997).jpg,0.0
+StyleGAN2,face (9973).jpg,0.00044
+SDXL,base_transforms/train-00000-of-00008.parquet#6,0.0172
+SDXL,base_transforms/train-00000-of-00008.parquet#30,0.09162
+SDXL,base_transforms/train-00000-of-00008.parquet#36,2e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#41,0.00212
+SDXL,base_transforms/train-00000-of-00008.parquet#60,1e-04
+SDXL,base_transforms/train-00000-of-00008.parquet#169,1e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#173,0.0009
+SDXL,base_transforms/train-00000-of-00008.parquet#174,1e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#202,0.00315
+SDXL,base_transforms/train-00000-of-00008.parquet#208,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#253,0.00023
+SDXL,base_transforms/train-00000-of-00008.parquet#286,1e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#314,0.0003
+SDXL,base_transforms/train-00000-of-00008.parquet#328,0.00113
+SDXL,base_transforms/train-00000-of-00008.parquet#345,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#355,0.02903
+SDXL,base_transforms/train-00000-of-00008.parquet#381,0.00109
+SDXL,base_transforms/train-00000-of-00008.parquet#403,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#422,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#461,1e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#500,0.00015
+SDXL,base_transforms/train-00000-of-00008.parquet#548,0.00317
+SDXL,base_transforms/train-00000-of-00008.parquet#559,0.00214
+SDXL,base_transforms/train-00000-of-00008.parquet#608,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#619,0.00012
+SDXL,base_transforms/train-00000-of-00008.parquet#637,6e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#644,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#661,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#668,0.00018
+SDXL,base_transforms/train-00000-of-00008.parquet#672,0.00907
+SDXL,base_transforms/train-00000-of-00008.parquet#683,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#686,4e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#693,0.03007
+SDXL,base_transforms/train-00000-of-00008.parquet#744,0.0028
+SDXL,base_transforms/train-00000-of-00008.parquet#788,0.0013
+SDXL,base_transforms/train-00000-of-00008.parquet#832,1e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#844,0.00348
+SDXL,base_transforms/train-00000-of-00008.parquet#866,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#927,0.00877
+SDXL,base_transforms/train-00000-of-00008.parquet#995,0.00152
+SDXL,base_transforms/train-00000-of-00008.parquet#1006,2e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#1037,0.00493
+SDXL,base_transforms/train-00000-of-00008.parquet#1087,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#1101,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#1105,0.0524
+SDXL,base_transforms/train-00000-of-00008.parquet#1132,0.00065
+SDXL,base_transforms/train-00000-of-00008.parquet#1160,0.00123
+SDXL,base_transforms/train-00000-of-00008.parquet#1191,4e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#1254,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#1257,0.00058
+SDXL,base_transforms/train-00000-of-00008.parquet#1287,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#1324,0.0082
+SDXL,base_transforms/train-00000-of-00008.parquet#1330,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#1339,0.00093
+SDXL,base_transforms/train-00000-of-00008.parquet#1357,0.00035
+SDXL,base_transforms/train-00000-of-00008.parquet#1359,2e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#1375,8e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#1380,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#1406,1e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#1410,8e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#1573,1e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#1579,0.00018
+SDXL,base_transforms/train-00000-of-00008.parquet#1648,0.00039
+SDXL,base_transforms/train-00000-of-00008.parquet#1657,0.00014
+SDXL,base_transforms/train-00000-of-00008.parquet#1688,2e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#1706,0.00012
+SDXL,base_transforms/train-00000-of-00008.parquet#1727,0.00689
+SDXL,base_transforms/train-00000-of-00008.parquet#1769,4e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#1837,0.00334
+SDXL,base_transforms/train-00000-of-00008.parquet#1881,0.00076
+SDXL,base_transforms/train-00000-of-00008.parquet#1903,0.00146
+SDXL,base_transforms/train-00000-of-00008.parquet#1933,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#2001,0.00821
+SDXL,base_transforms/train-00000-of-00008.parquet#2010,0.0019
+SDXL,base_transforms/train-00000-of-00008.parquet#2062,7e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#2088,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#2097,0.00626
+SDXL,base_transforms/train-00000-of-00008.parquet#2098,0.05317
+SDXL,base_transforms/train-00000-of-00008.parquet#2115,7e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#2149,0.00167
+SDXL,base_transforms/train-00000-of-00008.parquet#2181,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#2205,7e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#2211,0.00096
+SDXL,base_transforms/train-00000-of-00008.parquet#2213,1e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#2222,0.00012
+SDXL,base_transforms/train-00000-of-00008.parquet#2262,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#2291,0.00013
+SDXL,base_transforms/train-00000-of-00008.parquet#2302,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#2316,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#2322,0.00011
+SDXL,base_transforms/train-00000-of-00008.parquet#2336,0.00016
+SDXL,base_transforms/train-00000-of-00008.parquet#2359,0.00091
+SDXL,base_transforms/train-00000-of-00008.parquet#2369,4e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#2418,2e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#2441,0.02972
+SDXL,base_transforms/train-00000-of-00008.parquet#2459,0.00095
+SDXL,base_transforms/train-00000-of-00008.parquet#2472,0.0021
+SDXL,base_transforms/train-00000-of-00008.parquet#2473,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#2477,7e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#2507,7e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#2549,0.00068
+SDXL,base_transforms/train-00000-of-00008.parquet#2555,0.00148
+SDXL,base_transforms/train-00000-of-00008.parquet#2580,1e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#2583,1e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#2598,1e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#2632,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#2663,0.00028
+SDXL,base_transforms/train-00000-of-00008.parquet#2665,7e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#2668,1e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#2699,0.00055
+SDXL,base_transforms/train-00000-of-00008.parquet#2717,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#2813,2e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#2865,4e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#2877,3e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#2945,0.00011
+SDXL,base_transforms/train-00000-of-00008.parquet#2952,0.00027
+SDXL,base_transforms/train-00000-of-00008.parquet#2970,2e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#2977,0.00442
+SDXL,base_transforms/train-00000-of-00008.parquet#2983,0.00183
+SDXL,base_transforms/train-00000-of-00008.parquet#3011,0.00828
+SDXL,base_transforms/train-00000-of-00008.parquet#3017,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#3035,0.02251
+SDXL,base_transforms/train-00000-of-00008.parquet#3041,0.00142
+SDXL,base_transforms/train-00000-of-00008.parquet#3043,0.00027
+SDXL,base_transforms/train-00000-of-00008.parquet#3051,0.00593
+SDXL,base_transforms/train-00000-of-00008.parquet#3057,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#3072,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#3096,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#3205,4e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#3236,0.00345
+SDXL,base_transforms/train-00000-of-00008.parquet#3273,1e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#3279,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#3332,0.0048
+SDXL,base_transforms/train-00000-of-00008.parquet#3352,0.00072
+SDXL,base_transforms/train-00000-of-00008.parquet#3376,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#3383,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#3404,0.00011
+SDXL,base_transforms/train-00000-of-00008.parquet#3446,9e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#3452,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#3483,0.04685
+SDXL,base_transforms/train-00000-of-00008.parquet#3492,0.00015
+SDXL,base_transforms/train-00000-of-00008.parquet#3502,0.00016
+SDXL,base_transforms/train-00000-of-00008.parquet#3580,0.00014
+SDXL,base_transforms/train-00000-of-00008.parquet#3599,0.01555
+SDXL,base_transforms/train-00000-of-00008.parquet#3604,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#3625,0.00284
+SDXL,base_transforms/train-00000-of-00008.parquet#3689,0.00151
+SDXL,base_transforms/train-00000-of-00008.parquet#3706,0.02058
+SDXL,base_transforms/train-00000-of-00008.parquet#3710,0.00059
+SDXL,base_transforms/train-00000-of-00008.parquet#3739,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#3747,0.00011
+SDXL,base_transforms/train-00000-of-00008.parquet#3758,0.00056
+SDXL,base_transforms/train-00000-of-00008.parquet#3761,0.00012
+SDXL,base_transforms/train-00000-of-00008.parquet#3801,2e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#3809,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#3826,0.00969
+SDXL,base_transforms/train-00000-of-00008.parquet#3830,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#3838,0.00767
+SDXL,base_transforms/train-00000-of-00008.parquet#3923,0.00236
+SDXL,base_transforms/train-00000-of-00008.parquet#3935,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#3944,0.00235
+SDXL,base_transforms/train-00000-of-00008.parquet#4003,2e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#4058,1e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#4085,1e-04
+SDXL,base_transforms/train-00000-of-00008.parquet#4128,0.02044
+SDXL,base_transforms/train-00000-of-00008.parquet#4136,0.00016
+SDXL,base_transforms/train-00000-of-00008.parquet#4192,0.00094
+SDXL,base_transforms/train-00000-of-00008.parquet#4257,4e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#4306,0.00155
+SDXL,base_transforms/train-00000-of-00008.parquet#4314,0.00252
+SDXL,base_transforms/train-00000-of-00008.parquet#4324,0.02976
+SDXL,base_transforms/train-00000-of-00008.parquet#4344,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#4363,3e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#4394,0.12753
+SDXL,base_transforms/train-00000-of-00008.parquet#4477,0.00863
+SDXL,base_transforms/train-00000-of-00008.parquet#4480,1e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#4514,2e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#4519,4e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#4667,0.00299
+SDXL,base_transforms/train-00000-of-00008.parquet#4737,4e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#4741,0.00047
+SDXL,base_transforms/train-00000-of-00008.parquet#4767,0.00655
+SDXL,base_transforms/train-00000-of-00008.parquet#4815,0.00041
+SDXL,base_transforms/train-00000-of-00008.parquet#4831,8e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#4862,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#4877,0.0013
+SDXL,base_transforms/train-00000-of-00008.parquet#4900,0.33584
+SDXL,base_transforms/train-00000-of-00008.parquet#4950,0.00363
+SDXL,base_transforms/train-00000-of-00008.parquet#4955,3e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#4972,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#4981,0.00913
+SDXL,base_transforms/train-00000-of-00008.parquet#5045,0.0002
+SDXL,base_transforms/train-00000-of-00008.parquet#5116,6e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#5166,0.00125
+SDXL,base_transforms/train-00000-of-00008.parquet#5167,2e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#5192,1e-04
+SDXL,base_transforms/train-00000-of-00008.parquet#5198,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#5199,0.50608
+SDXL,base_transforms/train-00000-of-00008.parquet#5220,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#5228,0.00045
+SDXL,base_transforms/train-00000-of-00008.parquet#5232,0.00105
+SDXL,base_transforms/train-00000-of-00008.parquet#5268,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#5271,0.00411
+SDXL,base_transforms/train-00000-of-00008.parquet#5303,1e-04
+SDXL,base_transforms/train-00000-of-00008.parquet#5318,2e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#5378,0.01166
+SDXL,base_transforms/train-00000-of-00008.parquet#5387,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#5396,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#5426,0.00069
+SDXL,base_transforms/train-00000-of-00008.parquet#5510,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#5535,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#5569,2e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#5618,0.02201
+SDXL,base_transforms/train-00000-of-00008.parquet#5639,0.00032
+SDXL,base_transforms/train-00000-of-00008.parquet#5657,0.00069
+SDXL,base_transforms/train-00000-of-00008.parquet#5702,0.00011
+SDXL,base_transforms/train-00000-of-00008.parquet#5723,0.00336
+SDXL,base_transforms/train-00000-of-00008.parquet#5730,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#5732,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#5926,0.00031
+SDXL,base_transforms/train-00000-of-00008.parquet#5937,0.00289
+SDXL,base_transforms/train-00000-of-00008.parquet#5990,0.00189
+SDXL,base_transforms/train-00000-of-00008.parquet#5997,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#5999,0.00077
+SDXL,base_transforms/train-00000-of-00008.parquet#6015,0.00023
+SDXL,base_transforms/train-00000-of-00008.parquet#6045,1e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#6060,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#6076,1e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#6086,0.03359
+SDXL,base_transforms/train-00000-of-00008.parquet#6089,0.00159
+SDXL,base_transforms/train-00000-of-00008.parquet#6148,0.0041
+SDXL,base_transforms/train-00000-of-00008.parquet#6160,1e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#6181,0.00109
+SDXL,base_transforms/train-00000-of-00008.parquet#6213,0.02651
+SDXL,base_transforms/train-00000-of-00008.parquet#6214,0.00194
+SDXL,base_transforms/train-00000-of-00008.parquet#6224,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#6305,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#6331,1e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#6345,0.00011
+SDXL,base_transforms/train-00000-of-00008.parquet#6347,4e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#6350,0.02142
+SDXL,base_transforms/train-00000-of-00008.parquet#6371,5e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#6390,0.16295
+SDXL,base_transforms/train-00000-of-00008.parquet#6441,0.00864
+SDXL,base_transforms/train-00000-of-00008.parquet#6451,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#6485,3e-05
+SDXL,base_transforms/train-00000-of-00008.parquet#6508,0.01404
+SDXL,base_transforms/train-00000-of-00008.parquet#6517,0.0
+SDXL,base_transforms/train-00000-of-00008.parquet#6519,0.00029
+SDXL,base_transforms/train-00000-of-00008.parquet#6523,0.01221
+SDXL,base_transforms/train-00001-of-00008.parquet#94,0.0142
+SDXL,base_transforms/train-00001-of-00008.parquet#104,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#111,0.00023
+SDXL,base_transforms/train-00001-of-00008.parquet#155,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#201,8e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#295,0.0005
+SDXL,base_transforms/train-00001-of-00008.parquet#326,0.00111
+SDXL,base_transforms/train-00001-of-00008.parquet#387,0.00019
+SDXL,base_transforms/train-00001-of-00008.parquet#388,0.00037
+SDXL,base_transforms/train-00001-of-00008.parquet#428,0.00698
+SDXL,base_transforms/train-00001-of-00008.parquet#456,0.0003
+SDXL,base_transforms/train-00001-of-00008.parquet#534,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#576,0.00132
+SDXL,base_transforms/train-00001-of-00008.parquet#634,0.00411
+SDXL,base_transforms/train-00001-of-00008.parquet#647,2e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#686,0.00058
+SDXL,base_transforms/train-00001-of-00008.parquet#711,1e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#714,0.00027
+SDXL,base_transforms/train-00001-of-00008.parquet#718,0.00016
+SDXL,base_transforms/train-00001-of-00008.parquet#734,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#788,8e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#811,0.00021
+SDXL,base_transforms/train-00001-of-00008.parquet#829,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#849,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#858,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#960,0.00013
+SDXL,base_transforms/train-00001-of-00008.parquet#972,1e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#1002,0.00037
+SDXL,base_transforms/train-00001-of-00008.parquet#1035,0.00919
+SDXL,base_transforms/train-00001-of-00008.parquet#1079,2e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#1102,1e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#1112,0.00011
+SDXL,base_transforms/train-00001-of-00008.parquet#1139,0.03622
+SDXL,base_transforms/train-00001-of-00008.parquet#1144,5e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#1153,0.00129
+SDXL,base_transforms/train-00001-of-00008.parquet#1166,6e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#1184,0.00118
+SDXL,base_transforms/train-00001-of-00008.parquet#1188,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#1202,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#1228,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#1244,0.00204
+SDXL,base_transforms/train-00001-of-00008.parquet#1282,2e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#1283,3e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#1286,0.00018
+SDXL,base_transforms/train-00001-of-00008.parquet#1346,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#1394,3e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#1438,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#1456,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#1461,2e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#1464,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#1513,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#1544,2e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#1549,4e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#1568,0.02977
+SDXL,base_transforms/train-00001-of-00008.parquet#1574,0.00246
+SDXL,base_transforms/train-00001-of-00008.parquet#1577,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#1618,2e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#1767,0.00947
+SDXL,base_transforms/train-00001-of-00008.parquet#1774,0.00506
+SDXL,base_transforms/train-00001-of-00008.parquet#1781,0.00075
+SDXL,base_transforms/train-00001-of-00008.parquet#1787,0.00016
+SDXL,base_transforms/train-00001-of-00008.parquet#1809,0.00015
+SDXL,base_transforms/train-00001-of-00008.parquet#1819,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#1835,0.00037
+SDXL,base_transforms/train-00001-of-00008.parquet#1892,3e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#1945,0.00146
+SDXL,base_transforms/train-00001-of-00008.parquet#1987,1e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#2009,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#2046,5e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#2056,1e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#2075,3e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#2131,0.00264
+SDXL,base_transforms/train-00001-of-00008.parquet#2214,1e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#2220,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#2243,0.00011
+SDXL,base_transforms/train-00001-of-00008.parquet#2247,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#2264,9e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#2327,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#2359,0.25743
+SDXL,base_transforms/train-00001-of-00008.parquet#2362,0.00032
+SDXL,base_transforms/train-00001-of-00008.parquet#2387,0.00034
+SDXL,base_transforms/train-00001-of-00008.parquet#2395,0.00019
+SDXL,base_transforms/train-00001-of-00008.parquet#2396,1e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#2397,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#2411,0.00013
+SDXL,base_transforms/train-00001-of-00008.parquet#2422,0.00371
+SDXL,base_transforms/train-00001-of-00008.parquet#2423,8e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#2492,0.00066
+SDXL,base_transforms/train-00001-of-00008.parquet#2505,0.00025
+SDXL,base_transforms/train-00001-of-00008.parquet#2534,0.01992
+SDXL,base_transforms/train-00001-of-00008.parquet#2566,3e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#2593,0.00035
+SDXL,base_transforms/train-00001-of-00008.parquet#2686,1e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#2698,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#2706,0.0594
+SDXL,base_transforms/train-00001-of-00008.parquet#2746,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#2758,1e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#2759,0.07341
+SDXL,base_transforms/train-00001-of-00008.parquet#2777,0.00016
+SDXL,base_transforms/train-00001-of-00008.parquet#2789,7e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#2798,1e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#2806,0.00118
+SDXL,base_transforms/train-00001-of-00008.parquet#2871,0.00074
+SDXL,base_transforms/train-00001-of-00008.parquet#2877,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#2901,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#2928,0.00194
+SDXL,base_transforms/train-00001-of-00008.parquet#2939,2e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#2974,0.00022
+SDXL,base_transforms/train-00001-of-00008.parquet#2977,0.00546
+SDXL,base_transforms/train-00001-of-00008.parquet#3004,4e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#3015,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#3035,0.00031
+SDXL,base_transforms/train-00001-of-00008.parquet#3059,0.00019
+SDXL,base_transforms/train-00001-of-00008.parquet#3065,3e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#3089,3e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#3101,1e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#3114,1e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#3118,0.00015
+SDXL,base_transforms/train-00001-of-00008.parquet#3139,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#3145,0.00152
+SDXL,base_transforms/train-00001-of-00008.parquet#3168,1e-04
+SDXL,base_transforms/train-00001-of-00008.parquet#3179,0.0015
+SDXL,base_transforms/train-00001-of-00008.parquet#3185,5e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#3224,0.04099
+SDXL,base_transforms/train-00001-of-00008.parquet#3244,0.00166
+SDXL,base_transforms/train-00001-of-00008.parquet#3255,0.00011
+SDXL,base_transforms/train-00001-of-00008.parquet#3259,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#3270,0.0708
+SDXL,base_transforms/train-00001-of-00008.parquet#3271,0.02232
+SDXL,base_transforms/train-00001-of-00008.parquet#3287,0.00018
+SDXL,base_transforms/train-00001-of-00008.parquet#3319,0.0274
+SDXL,base_transforms/train-00001-of-00008.parquet#3327,1e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#3400,0.00115
+SDXL,base_transforms/train-00001-of-00008.parquet#3439,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#3445,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#3447,0.00042
+SDXL,base_transforms/train-00001-of-00008.parquet#3540,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#3587,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#3644,0.00036
+SDXL,base_transforms/train-00001-of-00008.parquet#3653,0.00252
+SDXL,base_transforms/train-00001-of-00008.parquet#3748,0.02636
+SDXL,base_transforms/train-00001-of-00008.parquet#3769,1e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#3797,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#3806,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#3827,0.00026
+SDXL,base_transforms/train-00001-of-00008.parquet#3842,0.00126
+SDXL,base_transforms/train-00001-of-00008.parquet#3870,0.00606
+SDXL,base_transforms/train-00001-of-00008.parquet#3926,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#3927,0.02796
+SDXL,base_transforms/train-00001-of-00008.parquet#3933,4e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#3955,0.14347
+SDXL,base_transforms/train-00001-of-00008.parquet#3974,0.00022
+SDXL,base_transforms/train-00001-of-00008.parquet#4035,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#4061,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#4065,1e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#4070,8e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#4096,0.00022
+SDXL,base_transforms/train-00001-of-00008.parquet#4100,0.00203
+SDXL,base_transforms/train-00001-of-00008.parquet#4112,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#4129,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#4145,1e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#4169,0.00016
+SDXL,base_transforms/train-00001-of-00008.parquet#4174,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#4225,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#4241,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#4275,0.00019
+SDXL,base_transforms/train-00001-of-00008.parquet#4296,0.07471
+SDXL,base_transforms/train-00001-of-00008.parquet#4337,0.00047
+SDXL,base_transforms/train-00001-of-00008.parquet#4552,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#4573,9e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#4597,0.00025
+SDXL,base_transforms/train-00001-of-00008.parquet#4598,2e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#4605,0.0415
+SDXL,base_transforms/train-00001-of-00008.parquet#4609,0.00047
+SDXL,base_transforms/train-00001-of-00008.parquet#4614,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#4615,7e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#4622,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#4633,0.00127
+SDXL,base_transforms/train-00001-of-00008.parquet#4681,0.00206
+SDXL,base_transforms/train-00001-of-00008.parquet#4707,1e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#4711,2e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#4730,8e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#4749,0.00015
+SDXL,base_transforms/train-00001-of-00008.parquet#4764,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#4815,4e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#4824,0.00389
+SDXL,base_transforms/train-00001-of-00008.parquet#4843,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#4881,0.00054
+SDXL,base_transforms/train-00001-of-00008.parquet#4884,1e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#4888,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#4905,0.00017
+SDXL,base_transforms/train-00001-of-00008.parquet#4914,0.03188
+SDXL,base_transforms/train-00001-of-00008.parquet#4924,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#4945,0.00017
+SDXL,base_transforms/train-00001-of-00008.parquet#4969,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#5007,0.00103
+SDXL,base_transforms/train-00001-of-00008.parquet#5010,9e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#5022,6e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#5036,0.00389
+SDXL,base_transforms/train-00001-of-00008.parquet#5038,0.05448
+SDXL,base_transforms/train-00001-of-00008.parquet#5059,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#5088,0.00069
+SDXL,base_transforms/train-00001-of-00008.parquet#5106,0.00071
+SDXL,base_transforms/train-00001-of-00008.parquet#5126,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#5156,1e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#5162,0.00013
+SDXL,base_transforms/train-00001-of-00008.parquet#5208,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#5210,0.00352
+SDXL,base_transforms/train-00001-of-00008.parquet#5223,0.00422
+SDXL,base_transforms/train-00001-of-00008.parquet#5249,0.01425
+SDXL,base_transforms/train-00001-of-00008.parquet#5261,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#5293,0.01053
+SDXL,base_transforms/train-00001-of-00008.parquet#5324,1e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#5363,6e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#5407,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#5413,0.00185
+SDXL,base_transforms/train-00001-of-00008.parquet#5439,6e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#5477,0.00064
+SDXL,base_transforms/train-00001-of-00008.parquet#5486,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#5495,0.00023
+SDXL,base_transforms/train-00001-of-00008.parquet#5520,0.00184
+SDXL,base_transforms/train-00001-of-00008.parquet#5523,4e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#5645,3e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#5700,0.00015
+SDXL,base_transforms/train-00001-of-00008.parquet#5738,1e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#5767,1e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#5770,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#5801,1e-04
+SDXL,base_transforms/train-00001-of-00008.parquet#5820,0.0002
+SDXL,base_transforms/train-00001-of-00008.parquet#5854,0.00042
+SDXL,base_transforms/train-00001-of-00008.parquet#5911,0.01261
+SDXL,base_transforms/train-00001-of-00008.parquet#5912,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#5958,7e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#5980,0.00288
+SDXL,base_transforms/train-00001-of-00008.parquet#5990,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#6001,0.00143
+SDXL,base_transforms/train-00001-of-00008.parquet#6004,0.00011
+SDXL,base_transforms/train-00001-of-00008.parquet#6025,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#6036,0.03479
+SDXL,base_transforms/train-00001-of-00008.parquet#6108,0.0
+SDXL,base_transforms/train-00001-of-00008.parquet#6203,8e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#6204,1e-05
+SDXL,base_transforms/train-00001-of-00008.parquet#6245,0.00277
+SDXL,base_transforms/train-00001-of-00008.parquet#6308,0.0012
+SDXL,base_transforms/train-00001-of-00008.parquet#6376,0.00676
+SDXL,base_transforms/train-00001-of-00008.parquet#6472,0.00015
+SDXL,base_transforms/train-00001-of-00008.parquet#6543,0.00141
+SDXL,base_transforms/train-00001-of-00008.parquet#6545,0.00043
+SDXL,base_transforms/train-00001-of-00008.parquet#6552,0.01144
+SDXL,base_transforms/train-00001-of-00008.parquet#6568,0.15378
+SDXL,base_transforms/train-00002-of-00008.parquet#50,0.00122
+SDXL,base_transforms/train-00002-of-00008.parquet#111,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#156,0.0158
+SDXL,base_transforms/train-00002-of-00008.parquet#175,0.00034
+SDXL,base_transforms/train-00002-of-00008.parquet#195,0.00116
+SDXL,base_transforms/train-00002-of-00008.parquet#198,0.00156
+SDXL,base_transforms/train-00002-of-00008.parquet#242,0.00208
+SDXL,base_transforms/train-00002-of-00008.parquet#244,0.1493
+SDXL,base_transforms/train-00002-of-00008.parquet#326,0.00015
+SDXL,base_transforms/train-00002-of-00008.parquet#338,0.00011
+SDXL,base_transforms/train-00002-of-00008.parquet#353,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#375,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#394,0.00721
+SDXL,base_transforms/train-00002-of-00008.parquet#397,1e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#444,2e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#452,0.00093
+SDXL,base_transforms/train-00002-of-00008.parquet#462,4e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#480,1e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#486,1e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#508,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#544,0.04593
+SDXL,base_transforms/train-00002-of-00008.parquet#552,1e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#569,0.00062
+SDXL,base_transforms/train-00002-of-00008.parquet#570,0.00071
+SDXL,base_transforms/train-00002-of-00008.parquet#583,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#597,0.00021
+SDXL,base_transforms/train-00002-of-00008.parquet#620,0.00456
+SDXL,base_transforms/train-00002-of-00008.parquet#663,0.02556
+SDXL,base_transforms/train-00002-of-00008.parquet#695,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#730,0.00268
+SDXL,base_transforms/train-00002-of-00008.parquet#778,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#794,0.00048
+SDXL,base_transforms/train-00002-of-00008.parquet#831,0.00402
+SDXL,base_transforms/train-00002-of-00008.parquet#860,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#863,0.00033
+SDXL,base_transforms/train-00002-of-00008.parquet#886,1e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#912,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#996,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#1001,0.00019
+SDXL,base_transforms/train-00002-of-00008.parquet#1017,0.10326
+SDXL,base_transforms/train-00002-of-00008.parquet#1093,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#1095,6e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#1097,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#1106,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#1215,0.0006
+SDXL,base_transforms/train-00002-of-00008.parquet#1301,2e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#1325,0.00013
+SDXL,base_transforms/train-00002-of-00008.parquet#1350,0.00789
+SDXL,base_transforms/train-00002-of-00008.parquet#1372,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#1388,5e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#1408,0.01988
+SDXL,base_transforms/train-00002-of-00008.parquet#1414,6e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#1416,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#1434,0.00222
+SDXL,base_transforms/train-00002-of-00008.parquet#1462,5e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#1485,8e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#1504,5e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#1560,0.00048
+SDXL,base_transforms/train-00002-of-00008.parquet#1581,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#1593,0.00074
+SDXL,base_transforms/train-00002-of-00008.parquet#1607,0.00525
+SDXL,base_transforms/train-00002-of-00008.parquet#1629,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#1654,0.00027
+SDXL,base_transforms/train-00002-of-00008.parquet#1700,0.00953
+SDXL,base_transforms/train-00002-of-00008.parquet#1702,7e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#1810,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#1864,0.00029
+SDXL,base_transforms/train-00002-of-00008.parquet#1880,1e-04
+SDXL,base_transforms/train-00002-of-00008.parquet#1885,0.00197
+SDXL,base_transforms/train-00002-of-00008.parquet#1898,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#1915,0.00016
+SDXL,base_transforms/train-00002-of-00008.parquet#1923,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#1931,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#2000,0.94699
+SDXL,base_transforms/train-00002-of-00008.parquet#2004,1e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#2011,0.00773
+SDXL,base_transforms/train-00002-of-00008.parquet#2050,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#2148,0.00658
+SDXL,base_transforms/train-00002-of-00008.parquet#2151,0.02003
+SDXL,base_transforms/train-00002-of-00008.parquet#2152,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#2155,0.00061
+SDXL,base_transforms/train-00002-of-00008.parquet#2175,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#2192,0.0012
+SDXL,base_transforms/train-00002-of-00008.parquet#2222,0.00243
+SDXL,base_transforms/train-00002-of-00008.parquet#2232,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#2239,0.0002
+SDXL,base_transforms/train-00002-of-00008.parquet#2253,0.00028
+SDXL,base_transforms/train-00002-of-00008.parquet#2259,7e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#2261,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#2310,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#2395,0.00273
+SDXL,base_transforms/train-00002-of-00008.parquet#2441,0.00039
+SDXL,base_transforms/train-00002-of-00008.parquet#2467,7e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#2494,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#2543,0.00028
+SDXL,base_transforms/train-00002-of-00008.parquet#2625,0.00079
+SDXL,base_transforms/train-00002-of-00008.parquet#2627,0.00015
+SDXL,base_transforms/train-00002-of-00008.parquet#2634,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#2661,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#2671,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#2688,0.00013
+SDXL,base_transforms/train-00002-of-00008.parquet#2698,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#2742,0.00014
+SDXL,base_transforms/train-00002-of-00008.parquet#2751,0.00019
+SDXL,base_transforms/train-00002-of-00008.parquet#2851,0.08642
+SDXL,base_transforms/train-00002-of-00008.parquet#2860,0.00686
+SDXL,base_transforms/train-00002-of-00008.parquet#2862,0.00013
+SDXL,base_transforms/train-00002-of-00008.parquet#2899,0.02296
+SDXL,base_transforms/train-00002-of-00008.parquet#2901,0.00011
+SDXL,base_transforms/train-00002-of-00008.parquet#2912,1e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#2914,0.00093
+SDXL,base_transforms/train-00002-of-00008.parquet#2919,4e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#2936,0.00016
+SDXL,base_transforms/train-00002-of-00008.parquet#2959,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#3016,0.00047
+SDXL,base_transforms/train-00002-of-00008.parquet#3038,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#3046,9e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#3054,0.00058
+SDXL,base_transforms/train-00002-of-00008.parquet#3063,1e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#3072,1e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#3114,2e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#3174,0.00068
+SDXL,base_transforms/train-00002-of-00008.parquet#3245,0.00575
+SDXL,base_transforms/train-00002-of-00008.parquet#3291,0.00025
+SDXL,base_transforms/train-00002-of-00008.parquet#3293,8e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#3371,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#3397,4e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#3417,0.00015
+SDXL,base_transforms/train-00002-of-00008.parquet#3428,0.00041
+SDXL,base_transforms/train-00002-of-00008.parquet#3429,4e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#3460,0.00011
+SDXL,base_transforms/train-00002-of-00008.parquet#3489,0.00015
+SDXL,base_transforms/train-00002-of-00008.parquet#3522,0.00016
+SDXL,base_transforms/train-00002-of-00008.parquet#3562,0.00013
+SDXL,base_transforms/train-00002-of-00008.parquet#3595,3e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#3608,1e-04
+SDXL,base_transforms/train-00002-of-00008.parquet#3632,0.00037
+SDXL,base_transforms/train-00002-of-00008.parquet#3674,1e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#3725,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#3741,7e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#3769,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#3805,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#3830,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#3875,0.05491
+SDXL,base_transforms/train-00002-of-00008.parquet#3877,3e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#3892,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#3922,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#4001,0.005
+SDXL,base_transforms/train-00002-of-00008.parquet#4002,0.00042
+SDXL,base_transforms/train-00002-of-00008.parquet#4052,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#4061,2e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#4076,2e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#4087,1e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#4089,0.00101
+SDXL,base_transforms/train-00002-of-00008.parquet#4097,0.00394
+SDXL,base_transforms/train-00002-of-00008.parquet#4101,0.00385
+SDXL,base_transforms/train-00002-of-00008.parquet#4135,1e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#4153,0.17244
+SDXL,base_transforms/train-00002-of-00008.parquet#4195,0.00032
+SDXL,base_transforms/train-00002-of-00008.parquet#4209,6e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#4218,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#4238,0.00277
+SDXL,base_transforms/train-00002-of-00008.parquet#4256,0.00582
+SDXL,base_transforms/train-00002-of-00008.parquet#4389,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#4429,0.0023
+SDXL,base_transforms/train-00002-of-00008.parquet#4480,7e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#4482,0.05153
+SDXL,base_transforms/train-00002-of-00008.parquet#4498,0.00013
+SDXL,base_transforms/train-00002-of-00008.parquet#4507,0.00287
+SDXL,base_transforms/train-00002-of-00008.parquet#4551,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#4556,0.00016
+SDXL,base_transforms/train-00002-of-00008.parquet#4576,0.00045
+SDXL,base_transforms/train-00002-of-00008.parquet#4587,0.00139
+SDXL,base_transforms/train-00002-of-00008.parquet#4588,0.0002
+SDXL,base_transforms/train-00002-of-00008.parquet#4639,0.00357
+SDXL,base_transforms/train-00002-of-00008.parquet#4723,1e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#4758,0.00942
+SDXL,base_transforms/train-00002-of-00008.parquet#4773,4e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#4794,0.00049
+SDXL,base_transforms/train-00002-of-00008.parquet#4798,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#4811,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#4813,0.17018
+SDXL,base_transforms/train-00002-of-00008.parquet#4889,4e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#4919,0.00014
+SDXL,base_transforms/train-00002-of-00008.parquet#4922,0.00141
+SDXL,base_transforms/train-00002-of-00008.parquet#4927,0.00017
+SDXL,base_transforms/train-00002-of-00008.parquet#4935,0.00236
+SDXL,base_transforms/train-00002-of-00008.parquet#4979,0.00049
+SDXL,base_transforms/train-00002-of-00008.parquet#5000,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#5010,1e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#5014,0.00035
+SDXL,base_transforms/train-00002-of-00008.parquet#5023,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#5032,0.0035
+SDXL,base_transforms/train-00002-of-00008.parquet#5074,0.00027
+SDXL,base_transforms/train-00002-of-00008.parquet#5094,0.02661
+SDXL,base_transforms/train-00002-of-00008.parquet#5121,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#5142,3e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#5175,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#5192,1e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#5217,1e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#5244,0.00093
+SDXL,base_transforms/train-00002-of-00008.parquet#5246,0.26968
+SDXL,base_transforms/train-00002-of-00008.parquet#5305,0.00578
+SDXL,base_transforms/train-00002-of-00008.parquet#5349,0.00027
+SDXL,base_transforms/train-00002-of-00008.parquet#5363,0.0003
+SDXL,base_transforms/train-00002-of-00008.parquet#5373,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#5395,0.00063
+SDXL,base_transforms/train-00002-of-00008.parquet#5409,0.00619
+SDXL,base_transforms/train-00002-of-00008.parquet#5463,9e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#5477,0.00071
+SDXL,base_transforms/train-00002-of-00008.parquet#5496,0.00049
+SDXL,base_transforms/train-00002-of-00008.parquet#5546,6e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#5566,0.10002
+SDXL,base_transforms/train-00002-of-00008.parquet#5567,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#5579,4e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#5594,2e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#5639,4e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#5694,0.00033
+SDXL,base_transforms/train-00002-of-00008.parquet#5736,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#5737,0.00023
+SDXL,base_transforms/train-00002-of-00008.parquet#5759,0.00015
+SDXL,base_transforms/train-00002-of-00008.parquet#5761,0.01254
+SDXL,base_transforms/train-00002-of-00008.parquet#5834,2e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#5844,0.00015
+SDXL,base_transforms/train-00002-of-00008.parquet#5874,2e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#5954,0.00016
+SDXL,base_transforms/train-00002-of-00008.parquet#5969,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#5977,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#5985,3e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#6063,1e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#6065,8e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#6066,1e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#6102,0.00686
+SDXL,base_transforms/train-00002-of-00008.parquet#6109,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#6121,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#6134,0.00136
+SDXL,base_transforms/train-00002-of-00008.parquet#6175,0.00673
+SDXL,base_transforms/train-00002-of-00008.parquet#6222,1e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#6253,0.00136
+SDXL,base_transforms/train-00002-of-00008.parquet#6258,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#6280,0.00319
+SDXL,base_transforms/train-00002-of-00008.parquet#6281,0.00021
+SDXL,base_transforms/train-00002-of-00008.parquet#6292,0.00057
+SDXL,base_transforms/train-00002-of-00008.parquet#6329,0.0005
+SDXL,base_transforms/train-00002-of-00008.parquet#6332,4e-05
+SDXL,base_transforms/train-00002-of-00008.parquet#6422,0.00079
+SDXL,base_transforms/train-00002-of-00008.parquet#6448,0.00105
+SDXL,base_transforms/train-00002-of-00008.parquet#6550,0.0
+SDXL,base_transforms/train-00002-of-00008.parquet#6578,0.00036
+SDXL,base_transforms/train-00002-of-00008.parquet#6583,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#20,0.0002
+SDXL,base_transforms/train-00003-of-00008.parquet#38,0.00155
+SDXL,base_transforms/train-00003-of-00008.parquet#55,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#76,0.00012
+SDXL,base_transforms/train-00003-of-00008.parquet#89,0.00017
+SDXL,base_transforms/train-00003-of-00008.parquet#106,0.01089
+SDXL,base_transforms/train-00003-of-00008.parquet#113,1e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#122,0.00047
+SDXL,base_transforms/train-00003-of-00008.parquet#142,0.0033
+SDXL,base_transforms/train-00003-of-00008.parquet#145,0.00191
+SDXL,base_transforms/train-00003-of-00008.parquet#149,1e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#164,7e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#208,0.00228
+SDXL,base_transforms/train-00003-of-00008.parquet#227,1e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#277,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#301,1e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#306,1e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#340,0.00027
+SDXL,base_transforms/train-00003-of-00008.parquet#385,0.00014
+SDXL,base_transforms/train-00003-of-00008.parquet#425,0.00144
+SDXL,base_transforms/train-00003-of-00008.parquet#459,2e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#479,0.01953
+SDXL,base_transforms/train-00003-of-00008.parquet#498,0.00043
+SDXL,base_transforms/train-00003-of-00008.parquet#510,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#569,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#597,0.00123
+SDXL,base_transforms/train-00003-of-00008.parquet#602,1e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#611,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#628,2e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#634,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#654,1e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#675,3e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#706,0.00403
+SDXL,base_transforms/train-00003-of-00008.parquet#749,0.12432
+SDXL,base_transforms/train-00003-of-00008.parquet#797,0.00039
+SDXL,base_transforms/train-00003-of-00008.parquet#834,0.02452
+SDXL,base_transforms/train-00003-of-00008.parquet#850,0.00011
+SDXL,base_transforms/train-00003-of-00008.parquet#859,0.0016
+SDXL,base_transforms/train-00003-of-00008.parquet#860,0.01122
+SDXL,base_transforms/train-00003-of-00008.parquet#904,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#906,0.00021
+SDXL,base_transforms/train-00003-of-00008.parquet#916,1e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#944,1e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#961,0.2156
+SDXL,base_transforms/train-00003-of-00008.parquet#969,0.0156
+SDXL,base_transforms/train-00003-of-00008.parquet#980,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#988,0.00041
+SDXL,base_transforms/train-00003-of-00008.parquet#993,0.00263
+SDXL,base_transforms/train-00003-of-00008.parquet#1077,0.00053
+SDXL,base_transforms/train-00003-of-00008.parquet#1119,0.05799
+SDXL,base_transforms/train-00003-of-00008.parquet#1172,0.00015
+SDXL,base_transforms/train-00003-of-00008.parquet#1211,2e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#1219,0.00197
+SDXL,base_transforms/train-00003-of-00008.parquet#1226,0.00261
+SDXL,base_transforms/train-00003-of-00008.parquet#1246,0.0044
+SDXL,base_transforms/train-00003-of-00008.parquet#1248,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#1282,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#1337,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#1361,5e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#1364,0.00037
+SDXL,base_transforms/train-00003-of-00008.parquet#1381,0.00075
+SDXL,base_transforms/train-00003-of-00008.parquet#1407,1e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#1481,0.00077
+SDXL,base_transforms/train-00003-of-00008.parquet#1552,6e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#1614,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#1624,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#1658,3e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#1706,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#1744,2e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#1749,0.01199
+SDXL,base_transforms/train-00003-of-00008.parquet#1752,0.01487
+SDXL,base_transforms/train-00003-of-00008.parquet#1763,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#1814,0.01167
+SDXL,base_transforms/train-00003-of-00008.parquet#1830,3e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#1839,0.08795
+SDXL,base_transforms/train-00003-of-00008.parquet#1845,0.00647
+SDXL,base_transforms/train-00003-of-00008.parquet#1857,3e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#1862,3e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#1912,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#1929,2e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#1988,0.00141
+SDXL,base_transforms/train-00003-of-00008.parquet#1997,0.00142
+SDXL,base_transforms/train-00003-of-00008.parquet#1998,0.00081
+SDXL,base_transforms/train-00003-of-00008.parquet#2050,0.00139
+SDXL,base_transforms/train-00003-of-00008.parquet#2106,0.00014
+SDXL,base_transforms/train-00003-of-00008.parquet#2120,0.00086
+SDXL,base_transforms/train-00003-of-00008.parquet#2126,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#2135,0.00291
+SDXL,base_transforms/train-00003-of-00008.parquet#2161,0.00014
+SDXL,base_transforms/train-00003-of-00008.parquet#2184,0.004
+SDXL,base_transforms/train-00003-of-00008.parquet#2188,3e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#2204,0.00119
+SDXL,base_transforms/train-00003-of-00008.parquet#2248,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#2282,5e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#2363,1e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#2399,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#2415,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#2427,0.00042
+SDXL,base_transforms/train-00003-of-00008.parquet#2428,0.10869
+SDXL,base_transforms/train-00003-of-00008.parquet#2460,4e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#2564,0.00029
+SDXL,base_transforms/train-00003-of-00008.parquet#2662,0.00347
+SDXL,base_transforms/train-00003-of-00008.parquet#2675,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#2686,4e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#2687,2e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#2748,9e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#2763,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#2790,3e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#2859,0.00081
+SDXL,base_transforms/train-00003-of-00008.parquet#2883,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#2902,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#2914,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#2940,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#2947,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#2958,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#2969,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#2970,0.0005
+SDXL,base_transforms/train-00003-of-00008.parquet#2973,1e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#3020,0.00937
+SDXL,base_transforms/train-00003-of-00008.parquet#3063,0.00017
+SDXL,base_transforms/train-00003-of-00008.parquet#3068,0.00013
+SDXL,base_transforms/train-00003-of-00008.parquet#3120,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#3151,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#3165,0.00054
+SDXL,base_transforms/train-00003-of-00008.parquet#3202,6e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#3238,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#3260,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#3281,0.05753
+SDXL,base_transforms/train-00003-of-00008.parquet#3295,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#3299,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#3310,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#3317,0.00086
+SDXL,base_transforms/train-00003-of-00008.parquet#3327,0.00016
+SDXL,base_transforms/train-00003-of-00008.parquet#3341,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#3348,0.0003
+SDXL,base_transforms/train-00003-of-00008.parquet#3357,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#3358,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#3364,4e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#3383,1e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#3385,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#3455,0.10827
+SDXL,base_transforms/train-00003-of-00008.parquet#3484,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#3489,0.03263
+SDXL,base_transforms/train-00003-of-00008.parquet#3505,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#3513,1e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#3514,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#3583,0.00251
+SDXL,base_transforms/train-00003-of-00008.parquet#3607,0.0003
+SDXL,base_transforms/train-00003-of-00008.parquet#3649,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#3789,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#3802,0.0012
+SDXL,base_transforms/train-00003-of-00008.parquet#3867,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#3913,1e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#3920,3e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#3929,0.22938
+SDXL,base_transforms/train-00003-of-00008.parquet#3975,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#3989,6e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#4072,3e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#4122,0.05436
+SDXL,base_transforms/train-00003-of-00008.parquet#4136,0.00051
+SDXL,base_transforms/train-00003-of-00008.parquet#4142,0.03792
+SDXL,base_transforms/train-00003-of-00008.parquet#4206,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#4215,0.00258
+SDXL,base_transforms/train-00003-of-00008.parquet#4231,0.02
+SDXL,base_transforms/train-00003-of-00008.parquet#4232,0.00061
+SDXL,base_transforms/train-00003-of-00008.parquet#4320,0.00027
+SDXL,base_transforms/train-00003-of-00008.parquet#4341,0.00028
+SDXL,base_transforms/train-00003-of-00008.parquet#4450,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#4452,0.00033
+SDXL,base_transforms/train-00003-of-00008.parquet#4456,0.0011
+SDXL,base_transforms/train-00003-of-00008.parquet#4460,0.00049
+SDXL,base_transforms/train-00003-of-00008.parquet#4474,0.00134
+SDXL,base_transforms/train-00003-of-00008.parquet#4490,0.00013
+SDXL,base_transforms/train-00003-of-00008.parquet#4527,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#4551,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#4621,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#4663,4e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#4667,9e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#4693,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#4708,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#4720,0.00073
+SDXL,base_transforms/train-00003-of-00008.parquet#4724,5e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#4774,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#4789,0.00022
+SDXL,base_transforms/train-00003-of-00008.parquet#4812,0.00232
+SDXL,base_transforms/train-00003-of-00008.parquet#4815,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#4825,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#4854,0.00657
+SDXL,base_transforms/train-00003-of-00008.parquet#4860,0.00018
+SDXL,base_transforms/train-00003-of-00008.parquet#4864,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#4933,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#4937,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#4977,1e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#4992,0.08438
+SDXL,base_transforms/train-00003-of-00008.parquet#5028,0.00013
+SDXL,base_transforms/train-00003-of-00008.parquet#5032,0.8171
+SDXL,base_transforms/train-00003-of-00008.parquet#5044,0.07981
+SDXL,base_transforms/train-00003-of-00008.parquet#5110,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#5150,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#5175,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#5190,0.00129
+SDXL,base_transforms/train-00003-of-00008.parquet#5202,0.03129
+SDXL,base_transforms/train-00003-of-00008.parquet#5275,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#5416,1e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#5426,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#5442,0.0153
+SDXL,base_transforms/train-00003-of-00008.parquet#5445,0.00015
+SDXL,base_transforms/train-00003-of-00008.parquet#5458,0.00011
+SDXL,base_transforms/train-00003-of-00008.parquet#5469,0.00241
+SDXL,base_transforms/train-00003-of-00008.parquet#5515,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#5516,0.00032
+SDXL,base_transforms/train-00003-of-00008.parquet#5524,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#5531,0.00086
+SDXL,base_transforms/train-00003-of-00008.parquet#5553,0.00276
+SDXL,base_transforms/train-00003-of-00008.parquet#5572,0.00087
+SDXL,base_transforms/train-00003-of-00008.parquet#5671,0.00113
+SDXL,base_transforms/train-00003-of-00008.parquet#5724,0.00527
+SDXL,base_transforms/train-00003-of-00008.parquet#5766,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#5809,0.06067
+SDXL,base_transforms/train-00003-of-00008.parquet#5879,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#5908,6e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#5937,0.00013
+SDXL,base_transforms/train-00003-of-00008.parquet#5956,1e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#5983,0.00149
+SDXL,base_transforms/train-00003-of-00008.parquet#6043,0.01172
+SDXL,base_transforms/train-00003-of-00008.parquet#6052,0.00151
+SDXL,base_transforms/train-00003-of-00008.parquet#6075,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#6080,0.00215
+SDXL,base_transforms/train-00003-of-00008.parquet#6127,4e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#6153,0.04112
+SDXL,base_transforms/train-00003-of-00008.parquet#6158,0.00068
+SDXL,base_transforms/train-00003-of-00008.parquet#6174,1e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#6181,0.03787
+SDXL,base_transforms/train-00003-of-00008.parquet#6204,0.00337
+SDXL,base_transforms/train-00003-of-00008.parquet#6212,0.00211
+SDXL,base_transforms/train-00003-of-00008.parquet#6218,0.01677
+SDXL,base_transforms/train-00003-of-00008.parquet#6287,0.00876
+SDXL,base_transforms/train-00003-of-00008.parquet#6352,0.00664
+SDXL,base_transforms/train-00003-of-00008.parquet#6401,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#6421,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#6425,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#6426,0.00024
+SDXL,base_transforms/train-00003-of-00008.parquet#6434,1e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#6476,0.00076
+SDXL,base_transforms/train-00003-of-00008.parquet#6482,0.0
+SDXL,base_transforms/train-00003-of-00008.parquet#6505,2e-05
+SDXL,base_transforms/train-00003-of-00008.parquet#6534,0.01156
+SDXL,base_transforms/train-00003-of-00008.parquet#6552,0.0083
+SDXL,base_transforms/train-00003-of-00008.parquet#6591,0.00137
+SDXL,base_transforms/train-00003-of-00008.parquet#6592,0.03257
+SDXL,base_transforms/train-00004-of-00008.parquet#19,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#31,0.00105
+SDXL,base_transforms/train-00004-of-00008.parquet#108,2e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#122,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#133,0.00039
+SDXL,base_transforms/train-00004-of-00008.parquet#175,0.00051
+SDXL,base_transforms/train-00004-of-00008.parquet#193,2e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#195,0.00013
+SDXL,base_transforms/train-00004-of-00008.parquet#215,0.00027
+SDXL,base_transforms/train-00004-of-00008.parquet#237,0.00617
+SDXL,base_transforms/train-00004-of-00008.parquet#248,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#258,8e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#282,2e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#291,0.00496
+SDXL,base_transforms/train-00004-of-00008.parquet#380,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#390,4e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#430,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#442,0.00992
+SDXL,base_transforms/train-00004-of-00008.parquet#443,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#476,0.01133
+SDXL,base_transforms/train-00004-of-00008.parquet#518,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#525,5e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#543,0.00505
+SDXL,base_transforms/train-00004-of-00008.parquet#560,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#601,0.00023
+SDXL,base_transforms/train-00004-of-00008.parquet#603,0.00108
+SDXL,base_transforms/train-00004-of-00008.parquet#606,1e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#610,0.00012
+SDXL,base_transforms/train-00004-of-00008.parquet#644,0.00022
+SDXL,base_transforms/train-00004-of-00008.parquet#658,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#664,0.00548
+SDXL,base_transforms/train-00004-of-00008.parquet#666,1e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#728,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#747,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#754,3e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#767,0.00018
+SDXL,base_transforms/train-00004-of-00008.parquet#795,0.15609
+SDXL,base_transforms/train-00004-of-00008.parquet#821,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#877,0.00055
+SDXL,base_transforms/train-00004-of-00008.parquet#974,0.01751
+SDXL,base_transforms/train-00004-of-00008.parquet#996,1e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#1014,0.00671
+SDXL,base_transforms/train-00004-of-00008.parquet#1078,0.01045
+SDXL,base_transforms/train-00004-of-00008.parquet#1150,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#1183,6e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#1189,0.00426
+SDXL,base_transforms/train-00004-of-00008.parquet#1212,0.06131
+SDXL,base_transforms/train-00004-of-00008.parquet#1217,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#1226,0.00436
+SDXL,base_transforms/train-00004-of-00008.parquet#1268,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#1269,3e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#1305,9e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#1333,1e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#1383,0.01062
+SDXL,base_transforms/train-00004-of-00008.parquet#1404,7e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#1408,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#1575,0.01608
+SDXL,base_transforms/train-00004-of-00008.parquet#1578,0.00381
+SDXL,base_transforms/train-00004-of-00008.parquet#1623,2e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#1640,1e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#1641,0.00359
+SDXL,base_transforms/train-00004-of-00008.parquet#1642,8e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#1646,0.00354
+SDXL,base_transforms/train-00004-of-00008.parquet#1658,6e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#1661,0.00231
+SDXL,base_transforms/train-00004-of-00008.parquet#1689,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#1717,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#1797,0.0002
+SDXL,base_transforms/train-00004-of-00008.parquet#1810,1e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#1873,0.00011
+SDXL,base_transforms/train-00004-of-00008.parquet#1893,1e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#1910,0.00835
+SDXL,base_transforms/train-00004-of-00008.parquet#1911,0.0152
+SDXL,base_transforms/train-00004-of-00008.parquet#1924,0.01117
+SDXL,base_transforms/train-00004-of-00008.parquet#1936,3e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#1958,0.00084
+SDXL,base_transforms/train-00004-of-00008.parquet#1970,0.09205
+SDXL,base_transforms/train-00004-of-00008.parquet#1982,0.00541
+SDXL,base_transforms/train-00004-of-00008.parquet#2006,0.01068
+SDXL,base_transforms/train-00004-of-00008.parquet#2012,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#2013,0.04545
+SDXL,base_transforms/train-00004-of-00008.parquet#2018,0.00199
+SDXL,base_transforms/train-00004-of-00008.parquet#2053,0.0135
+SDXL,base_transforms/train-00004-of-00008.parquet#2057,0.00064
+SDXL,base_transforms/train-00004-of-00008.parquet#2059,7e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#2086,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#2123,1e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#2128,0.00055
+SDXL,base_transforms/train-00004-of-00008.parquet#2132,0.29423
+SDXL,base_transforms/train-00004-of-00008.parquet#2175,3e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#2202,0.00117
+SDXL,base_transforms/train-00004-of-00008.parquet#2211,0.00205
+SDXL,base_transforms/train-00004-of-00008.parquet#2229,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#2272,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#2276,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#2319,0.00019
+SDXL,base_transforms/train-00004-of-00008.parquet#2369,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#2376,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#2409,0.00083
+SDXL,base_transforms/train-00004-of-00008.parquet#2448,0.00116
+SDXL,base_transforms/train-00004-of-00008.parquet#2487,0.01247
+SDXL,base_transforms/train-00004-of-00008.parquet#2505,0.00447
+SDXL,base_transforms/train-00004-of-00008.parquet#2531,0.03235
+SDXL,base_transforms/train-00004-of-00008.parquet#2542,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#2580,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#2585,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#2664,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#2739,0.00224
+SDXL,base_transforms/train-00004-of-00008.parquet#2778,0.00013
+SDXL,base_transforms/train-00004-of-00008.parquet#2820,0.14145
+SDXL,base_transforms/train-00004-of-00008.parquet#2833,0.00878
+SDXL,base_transforms/train-00004-of-00008.parquet#2862,9e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#2863,0.0053
+SDXL,base_transforms/train-00004-of-00008.parquet#2877,0.02052
+SDXL,base_transforms/train-00004-of-00008.parquet#2895,0.01143
+SDXL,base_transforms/train-00004-of-00008.parquet#2901,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#2905,0.00026
+SDXL,base_transforms/train-00004-of-00008.parquet#2971,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#3001,0.02589
+SDXL,base_transforms/train-00004-of-00008.parquet#3008,1e-04
+SDXL,base_transforms/train-00004-of-00008.parquet#3020,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#3061,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#3079,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#3094,0.00053
+SDXL,base_transforms/train-00004-of-00008.parquet#3128,0.0007
+SDXL,base_transforms/train-00004-of-00008.parquet#3138,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#3182,0.04259
+SDXL,base_transforms/train-00004-of-00008.parquet#3190,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#3230,0.00021
+SDXL,base_transforms/train-00004-of-00008.parquet#3253,0.00019
+SDXL,base_transforms/train-00004-of-00008.parquet#3272,0.00092
+SDXL,base_transforms/train-00004-of-00008.parquet#3295,1e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#3376,2e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#3413,0.00072
+SDXL,base_transforms/train-00004-of-00008.parquet#3427,0.00026
+SDXL,base_transforms/train-00004-of-00008.parquet#3447,0.00018
+SDXL,base_transforms/train-00004-of-00008.parquet#3457,0.00611
+SDXL,base_transforms/train-00004-of-00008.parquet#3489,0.00052
+SDXL,base_transforms/train-00004-of-00008.parquet#3501,2e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#3529,0.00128
+SDXL,base_transforms/train-00004-of-00008.parquet#3620,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#3645,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#3680,0.00017
+SDXL,base_transforms/train-00004-of-00008.parquet#3735,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#3742,0.00027
+SDXL,base_transforms/train-00004-of-00008.parquet#3777,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#3790,0.03506
+SDXL,base_transforms/train-00004-of-00008.parquet#3797,0.00646
+SDXL,base_transforms/train-00004-of-00008.parquet#3837,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#3842,0.00032
+SDXL,base_transforms/train-00004-of-00008.parquet#3886,0.01636
+SDXL,base_transforms/train-00004-of-00008.parquet#3926,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#3932,9e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#3969,0.00214
+SDXL,base_transforms/train-00004-of-00008.parquet#3980,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#3994,0.00313
+SDXL,base_transforms/train-00004-of-00008.parquet#4040,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#4045,0.00026
+SDXL,base_transforms/train-00004-of-00008.parquet#4058,0.00023
+SDXL,base_transforms/train-00004-of-00008.parquet#4063,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#4086,6e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#4162,1e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#4186,3e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#4194,0.00472
+SDXL,base_transforms/train-00004-of-00008.parquet#4208,0.00925
+SDXL,base_transforms/train-00004-of-00008.parquet#4213,0.00011
+SDXL,base_transforms/train-00004-of-00008.parquet#4224,0.01436
+SDXL,base_transforms/train-00004-of-00008.parquet#4283,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#4369,0.00065
+SDXL,base_transforms/train-00004-of-00008.parquet#4473,0.00353
+SDXL,base_transforms/train-00004-of-00008.parquet#4491,0.04307
+SDXL,base_transforms/train-00004-of-00008.parquet#4514,0.0021
+SDXL,base_transforms/train-00004-of-00008.parquet#4520,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#4523,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#4544,1e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#4570,0.01274
+SDXL,base_transforms/train-00004-of-00008.parquet#4574,3e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#4591,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#4595,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#4601,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#4603,0.00784
+SDXL,base_transforms/train-00004-of-00008.parquet#4616,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#4631,0.00015
+SDXL,base_transforms/train-00004-of-00008.parquet#4645,0.00518
+SDXL,base_transforms/train-00004-of-00008.parquet#4697,1e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#4720,0.00095
+SDXL,base_transforms/train-00004-of-00008.parquet#4771,3e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#4782,0.00177
+SDXL,base_transforms/train-00004-of-00008.parquet#4809,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#4873,0.00462
+SDXL,base_transforms/train-00004-of-00008.parquet#4877,0.09618
+SDXL,base_transforms/train-00004-of-00008.parquet#4889,0.00017
+SDXL,base_transforms/train-00004-of-00008.parquet#4906,0.00062
+SDXL,base_transforms/train-00004-of-00008.parquet#4922,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#4962,1e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#4986,0.00033
+SDXL,base_transforms/train-00004-of-00008.parquet#4991,0.00215
+SDXL,base_transforms/train-00004-of-00008.parquet#5019,0.00034
+SDXL,base_transforms/train-00004-of-00008.parquet#5036,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#5132,0.00026
+SDXL,base_transforms/train-00004-of-00008.parquet#5136,1e-04
+SDXL,base_transforms/train-00004-of-00008.parquet#5166,1e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#5187,0.00187
+SDXL,base_transforms/train-00004-of-00008.parquet#5381,0.00905
+SDXL,base_transforms/train-00004-of-00008.parquet#5417,2e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#5436,0.00647
+SDXL,base_transforms/train-00004-of-00008.parquet#5438,0.00036
+SDXL,base_transforms/train-00004-of-00008.parquet#5469,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#5479,2e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#5503,0.00706
+SDXL,base_transforms/train-00004-of-00008.parquet#5559,0.06105
+SDXL,base_transforms/train-00004-of-00008.parquet#5568,0.00559
+SDXL,base_transforms/train-00004-of-00008.parquet#5594,3e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#5604,1e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#5632,0.00017
+SDXL,base_transforms/train-00004-of-00008.parquet#5647,7e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#5654,1e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#5692,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#5710,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#5726,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#5739,1e-04
+SDXL,base_transforms/train-00004-of-00008.parquet#5754,0.03501
+SDXL,base_transforms/train-00004-of-00008.parquet#5798,1e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#5849,0.0006
+SDXL,base_transforms/train-00004-of-00008.parquet#5882,0.09828
+SDXL,base_transforms/train-00004-of-00008.parquet#5886,0.01425
+SDXL,base_transforms/train-00004-of-00008.parquet#5890,2e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#5891,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#5900,1e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#5906,0.00041
+SDXL,base_transforms/train-00004-of-00008.parquet#5942,0.00253
+SDXL,base_transforms/train-00004-of-00008.parquet#5959,2e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#6021,0.00178
+SDXL,base_transforms/train-00004-of-00008.parquet#6038,3e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#6058,0.00013
+SDXL,base_transforms/train-00004-of-00008.parquet#6063,4e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#6101,7e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#6222,3e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#6247,2e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#6263,2e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#6288,0.00159
+SDXL,base_transforms/train-00004-of-00008.parquet#6355,0.00111
+SDXL,base_transforms/train-00004-of-00008.parquet#6376,0.00048
+SDXL,base_transforms/train-00004-of-00008.parquet#6393,0.00891
+SDXL,base_transforms/train-00004-of-00008.parquet#6414,0.00557
+SDXL,base_transforms/train-00004-of-00008.parquet#6443,5e-05
+SDXL,base_transforms/train-00004-of-00008.parquet#6462,0.01453
+SDXL,base_transforms/train-00004-of-00008.parquet#6479,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#6545,0.0
+SDXL,base_transforms/train-00004-of-00008.parquet#6546,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#0,0.01662
+SDXL,base_transforms/train-00005-of-00008.parquet#81,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#95,1e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#104,0.00113
+SDXL,base_transforms/train-00005-of-00008.parquet#107,0.00384
+SDXL,base_transforms/train-00005-of-00008.parquet#136,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#160,0.00091
+SDXL,base_transforms/train-00005-of-00008.parquet#164,0.28443
+SDXL,base_transforms/train-00005-of-00008.parquet#203,0.00116
+SDXL,base_transforms/train-00005-of-00008.parquet#218,0.24795
+SDXL,base_transforms/train-00005-of-00008.parquet#229,7e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#230,5e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#238,0.00961
+SDXL,base_transforms/train-00005-of-00008.parquet#271,0.02304
+SDXL,base_transforms/train-00005-of-00008.parquet#305,0.00017
+SDXL,base_transforms/train-00005-of-00008.parquet#322,0.00111
+SDXL,base_transforms/train-00005-of-00008.parquet#328,0.00809
+SDXL,base_transforms/train-00005-of-00008.parquet#344,0.04411
+SDXL,base_transforms/train-00005-of-00008.parquet#363,0.00033
+SDXL,base_transforms/train-00005-of-00008.parquet#530,0.00047
+SDXL,base_transforms/train-00005-of-00008.parquet#577,0.00145
+SDXL,base_transforms/train-00005-of-00008.parquet#627,0.00018
+SDXL,base_transforms/train-00005-of-00008.parquet#644,4e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#658,0.0002
+SDXL,base_transforms/train-00005-of-00008.parquet#666,0.00082
+SDXL,base_transforms/train-00005-of-00008.parquet#679,0.05558
+SDXL,base_transforms/train-00005-of-00008.parquet#713,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#715,0.009
+SDXL,base_transforms/train-00005-of-00008.parquet#759,6e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#774,0.00313
+SDXL,base_transforms/train-00005-of-00008.parquet#902,0.00042
+SDXL,base_transforms/train-00005-of-00008.parquet#916,0.00052
+SDXL,base_transforms/train-00005-of-00008.parquet#935,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#946,5e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#982,1e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#1030,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#1060,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#1133,0.00133
+SDXL,base_transforms/train-00005-of-00008.parquet#1140,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#1163,0.0002
+SDXL,base_transforms/train-00005-of-00008.parquet#1203,0.00982
+SDXL,base_transforms/train-00005-of-00008.parquet#1205,0.00092
+SDXL,base_transforms/train-00005-of-00008.parquet#1237,4e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#1240,3e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#1277,0.00203
+SDXL,base_transforms/train-00005-of-00008.parquet#1366,6e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#1397,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#1416,0.00011
+SDXL,base_transforms/train-00005-of-00008.parquet#1450,0.00028
+SDXL,base_transforms/train-00005-of-00008.parquet#1471,0.00128
+SDXL,base_transforms/train-00005-of-00008.parquet#1507,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#1509,0.00084
+SDXL,base_transforms/train-00005-of-00008.parquet#1566,0.00021
+SDXL,base_transforms/train-00005-of-00008.parquet#1590,2e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#1633,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#1635,0.00596
+SDXL,base_transforms/train-00005-of-00008.parquet#1647,3e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#1661,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#1678,0.00569
+SDXL,base_transforms/train-00005-of-00008.parquet#1696,2e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#1724,1e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#1741,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#1792,0.00049
+SDXL,base_transforms/train-00005-of-00008.parquet#1816,4e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#1873,0.07264
+SDXL,base_transforms/train-00005-of-00008.parquet#1892,0.00785
+SDXL,base_transforms/train-00005-of-00008.parquet#1898,0.00295
+SDXL,base_transforms/train-00005-of-00008.parquet#1927,4e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#2057,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#2067,8e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#2095,4e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#2112,0.00023
+SDXL,base_transforms/train-00005-of-00008.parquet#2117,2e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#2128,0.01636
+SDXL,base_transforms/train-00005-of-00008.parquet#2139,0.0056
+SDXL,base_transforms/train-00005-of-00008.parquet#2155,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#2165,6e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#2173,0.00835
+SDXL,base_transforms/train-00005-of-00008.parquet#2195,0.0015
+SDXL,base_transforms/train-00005-of-00008.parquet#2222,0.00013
+SDXL,base_transforms/train-00005-of-00008.parquet#2283,0.00937
+SDXL,base_transforms/train-00005-of-00008.parquet#2337,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#2359,9e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#2369,8e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#2393,0.00013
+SDXL,base_transforms/train-00005-of-00008.parquet#2395,0.00325
+SDXL,base_transforms/train-00005-of-00008.parquet#2409,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#2428,0.00302
+SDXL,base_transforms/train-00005-of-00008.parquet#2449,0.00012
+SDXL,base_transforms/train-00005-of-00008.parquet#2457,0.00117
+SDXL,base_transforms/train-00005-of-00008.parquet#2464,0.0039
+SDXL,base_transforms/train-00005-of-00008.parquet#2488,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#2545,4e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#2568,4e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#2589,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#2590,0.00241
+SDXL,base_transforms/train-00005-of-00008.parquet#2609,0.00018
+SDXL,base_transforms/train-00005-of-00008.parquet#2720,0.00463
+SDXL,base_transforms/train-00005-of-00008.parquet#2826,0.00969
+SDXL,base_transforms/train-00005-of-00008.parquet#2855,9e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#2858,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#2911,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#2997,7e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#3023,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#3048,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#3061,0.00151
+SDXL,base_transforms/train-00005-of-00008.parquet#3140,0.00951
+SDXL,base_transforms/train-00005-of-00008.parquet#3214,0.00519
+SDXL,base_transforms/train-00005-of-00008.parquet#3219,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#3242,0.00046
+SDXL,base_transforms/train-00005-of-00008.parquet#3275,0.00733
+SDXL,base_transforms/train-00005-of-00008.parquet#3316,0.00038
+SDXL,base_transforms/train-00005-of-00008.parquet#3329,0.02502
+SDXL,base_transforms/train-00005-of-00008.parquet#3332,0.00624
+SDXL,base_transforms/train-00005-of-00008.parquet#3352,1e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#3363,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#3367,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#3399,1e-04
+SDXL,base_transforms/train-00005-of-00008.parquet#3401,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#3423,0.00028
+SDXL,base_transforms/train-00005-of-00008.parquet#3435,0.00041
+SDXL,base_transforms/train-00005-of-00008.parquet#3447,0.01251
+SDXL,base_transforms/train-00005-of-00008.parquet#3453,0.00073
+SDXL,base_transforms/train-00005-of-00008.parquet#3508,0.0018
+SDXL,base_transforms/train-00005-of-00008.parquet#3539,8e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#3562,0.93449
+SDXL,base_transforms/train-00005-of-00008.parquet#3563,0.0077
+SDXL,base_transforms/train-00005-of-00008.parquet#3604,9e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#3607,5e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#3662,0.05005
+SDXL,base_transforms/train-00005-of-00008.parquet#3680,0.00182
+SDXL,base_transforms/train-00005-of-00008.parquet#3689,0.04186
+SDXL,base_transforms/train-00005-of-00008.parquet#3704,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#3720,0.00105
+SDXL,base_transforms/train-00005-of-00008.parquet#3781,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#3793,0.00756
+SDXL,base_transforms/train-00005-of-00008.parquet#3823,6e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#3862,0.00123
+SDXL,base_transforms/train-00005-of-00008.parquet#3874,2e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#3917,0.00035
+SDXL,base_transforms/train-00005-of-00008.parquet#3952,0.00109
+SDXL,base_transforms/train-00005-of-00008.parquet#3977,0.00029
+SDXL,base_transforms/train-00005-of-00008.parquet#3978,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#4019,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#4034,0.00014
+SDXL,base_transforms/train-00005-of-00008.parquet#4042,1e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#4048,0.00013
+SDXL,base_transforms/train-00005-of-00008.parquet#4052,0.00095
+SDXL,base_transforms/train-00005-of-00008.parquet#4063,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#4073,0.00058
+SDXL,base_transforms/train-00005-of-00008.parquet#4082,0.04573
+SDXL,base_transforms/train-00005-of-00008.parquet#4114,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#4144,0.00214
+SDXL,base_transforms/train-00005-of-00008.parquet#4160,0.00075
+SDXL,base_transforms/train-00005-of-00008.parquet#4168,0.00026
+SDXL,base_transforms/train-00005-of-00008.parquet#4179,0.00022
+SDXL,base_transforms/train-00005-of-00008.parquet#4183,6e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#4224,0.0035
+SDXL,base_transforms/train-00005-of-00008.parquet#4264,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#4319,0.0004
+SDXL,base_transforms/train-00005-of-00008.parquet#4333,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#4346,3e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#4380,1e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#4412,1e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#4423,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#4457,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#4463,0.00088
+SDXL,base_transforms/train-00005-of-00008.parquet#4504,1e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#4550,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#4553,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#4581,0.02158
+SDXL,base_transforms/train-00005-of-00008.parquet#4631,1e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#4652,3e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#4689,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#4786,3e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#4810,0.00051
+SDXL,base_transforms/train-00005-of-00008.parquet#4819,0.00108
+SDXL,base_transforms/train-00005-of-00008.parquet#4915,1e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#4955,0.00342
+SDXL,base_transforms/train-00005-of-00008.parquet#4967,0.04103
+SDXL,base_transforms/train-00005-of-00008.parquet#4977,0.02472
+SDXL,base_transforms/train-00005-of-00008.parquet#4992,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#5017,0.00082
+SDXL,base_transforms/train-00005-of-00008.parquet#5018,0.00216
+SDXL,base_transforms/train-00005-of-00008.parquet#5029,0.00044
+SDXL,base_transforms/train-00005-of-00008.parquet#5055,1e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#5083,0.00011
+SDXL,base_transforms/train-00005-of-00008.parquet#5103,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#5154,2e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#5163,0.01624
+SDXL,base_transforms/train-00005-of-00008.parquet#5242,0.00175
+SDXL,base_transforms/train-00005-of-00008.parquet#5254,0.00361
+SDXL,base_transforms/train-00005-of-00008.parquet#5274,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#5288,0.00164
+SDXL,base_transforms/train-00005-of-00008.parquet#5289,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#5358,0.03035
+SDXL,base_transforms/train-00005-of-00008.parquet#5360,0.0002
+SDXL,base_transforms/train-00005-of-00008.parquet#5366,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#5377,0.08987
+SDXL,base_transforms/train-00005-of-00008.parquet#5382,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#5401,0.00034
+SDXL,base_transforms/train-00005-of-00008.parquet#5404,0.00027
+SDXL,base_transforms/train-00005-of-00008.parquet#5428,0.01047
+SDXL,base_transforms/train-00005-of-00008.parquet#5434,8e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#5466,0.00074
+SDXL,base_transforms/train-00005-of-00008.parquet#5498,0.05699
+SDXL,base_transforms/train-00005-of-00008.parquet#5531,6e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#5568,9e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#5653,0.02804
+SDXL,base_transforms/train-00005-of-00008.parquet#5696,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#5704,0.00013
+SDXL,base_transforms/train-00005-of-00008.parquet#5740,0.0004
+SDXL,base_transforms/train-00005-of-00008.parquet#5747,1e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#5802,0.00118
+SDXL,base_transforms/train-00005-of-00008.parquet#5809,0.00013
+SDXL,base_transforms/train-00005-of-00008.parquet#5877,0.00041
+SDXL,base_transforms/train-00005-of-00008.parquet#5894,0.00092
+SDXL,base_transforms/train-00005-of-00008.parquet#5935,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#5939,6e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#5943,0.00049
+SDXL,base_transforms/train-00005-of-00008.parquet#5947,0.00233
+SDXL,base_transforms/train-00005-of-00008.parquet#5950,0.04324
+SDXL,base_transforms/train-00005-of-00008.parquet#6006,3e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#6028,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#6058,0.22808
+SDXL,base_transforms/train-00005-of-00008.parquet#6065,1e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#6066,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#6085,5e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#6143,2e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#6148,0.00013
+SDXL,base_transforms/train-00005-of-00008.parquet#6171,5e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#6175,0.00063
+SDXL,base_transforms/train-00005-of-00008.parquet#6227,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#6236,0.01475
+SDXL,base_transforms/train-00005-of-00008.parquet#6253,0.08141
+SDXL,base_transforms/train-00005-of-00008.parquet#6267,0.00218
+SDXL,base_transforms/train-00005-of-00008.parquet#6328,5e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#6354,9e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#6394,2e-05
+SDXL,base_transforms/train-00005-of-00008.parquet#6395,0.00035
+SDXL,base_transforms/train-00005-of-00008.parquet#6443,0.00032
+SDXL,base_transforms/train-00005-of-00008.parquet#6462,0.00052
+SDXL,base_transforms/train-00005-of-00008.parquet#6465,0.00069
+SDXL,base_transforms/train-00005-of-00008.parquet#6495,0.00211
+SDXL,base_transforms/train-00005-of-00008.parquet#6511,0.00203
+SDXL,base_transforms/train-00005-of-00008.parquet#6520,0.45249
+SDXL,base_transforms/train-00005-of-00008.parquet#6527,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#6532,0.0
+SDXL,base_transforms/train-00005-of-00008.parquet#6558,0.32884
+SDXL,base_transforms/train-00005-of-00008.parquet#6567,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#17,1e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#63,0.002
+SDXL,base_transforms/train-00006-of-00008.parquet#77,0.0004
+SDXL,base_transforms/train-00006-of-00008.parquet#138,0.07303
+SDXL,base_transforms/train-00006-of-00008.parquet#143,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#157,0.00108
+SDXL,base_transforms/train-00006-of-00008.parquet#173,1e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#186,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#189,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#204,0.00011
+SDXL,base_transforms/train-00006-of-00008.parquet#212,0.00795
+SDXL,base_transforms/train-00006-of-00008.parquet#217,0.00188
+SDXL,base_transforms/train-00006-of-00008.parquet#226,0.00031
+SDXL,base_transforms/train-00006-of-00008.parquet#263,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#295,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#317,0.0007
+SDXL,base_transforms/train-00006-of-00008.parquet#360,0.00665
+SDXL,base_transforms/train-00006-of-00008.parquet#367,0.00024
+SDXL,base_transforms/train-00006-of-00008.parquet#402,0.00017
+SDXL,base_transforms/train-00006-of-00008.parquet#469,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#470,0.00017
+SDXL,base_transforms/train-00006-of-00008.parquet#491,0.01825
+SDXL,base_transforms/train-00006-of-00008.parquet#522,0.02223
+SDXL,base_transforms/train-00006-of-00008.parquet#535,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#575,0.00025
+SDXL,base_transforms/train-00006-of-00008.parquet#599,0.00056
+SDXL,base_transforms/train-00006-of-00008.parquet#600,1e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#603,0.00306
+SDXL,base_transforms/train-00006-of-00008.parquet#651,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#661,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#673,0.00013
+SDXL,base_transforms/train-00006-of-00008.parquet#700,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#715,0.00587
+SDXL,base_transforms/train-00006-of-00008.parquet#762,1e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#781,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#876,2e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#881,2e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#890,0.00018
+SDXL,base_transforms/train-00006-of-00008.parquet#1002,7e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#1024,0.00049
+SDXL,base_transforms/train-00006-of-00008.parquet#1051,0.0003
+SDXL,base_transforms/train-00006-of-00008.parquet#1076,0.00027
+SDXL,base_transforms/train-00006-of-00008.parquet#1086,0.00144
+SDXL,base_transforms/train-00006-of-00008.parquet#1090,0.00213
+SDXL,base_transforms/train-00006-of-00008.parquet#1127,0.02591
+SDXL,base_transforms/train-00006-of-00008.parquet#1141,2e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#1167,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#1204,3e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#1208,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#1270,0.03326
+SDXL,base_transforms/train-00006-of-00008.parquet#1323,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#1330,0.00584
+SDXL,base_transforms/train-00006-of-00008.parquet#1368,5e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#1373,0.0006
+SDXL,base_transforms/train-00006-of-00008.parquet#1414,0.00013
+SDXL,base_transforms/train-00006-of-00008.parquet#1423,0.0004
+SDXL,base_transforms/train-00006-of-00008.parquet#1427,0.00099
+SDXL,base_transforms/train-00006-of-00008.parquet#1438,0.001
+SDXL,base_transforms/train-00006-of-00008.parquet#1446,2e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#1455,0.00011
+SDXL,base_transforms/train-00006-of-00008.parquet#1465,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#1559,3e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#1577,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#1593,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#1608,0.0004
+SDXL,base_transforms/train-00006-of-00008.parquet#1611,0.00023
+SDXL,base_transforms/train-00006-of-00008.parquet#1630,0.00124
+SDXL,base_transforms/train-00006-of-00008.parquet#1653,0.01094
+SDXL,base_transforms/train-00006-of-00008.parquet#1680,0.0455
+SDXL,base_transforms/train-00006-of-00008.parquet#1692,0.00104
+SDXL,base_transforms/train-00006-of-00008.parquet#1748,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#1822,2e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#1847,4e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#1862,0.00013
+SDXL,base_transforms/train-00006-of-00008.parquet#1899,6e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#1918,0.00043
+SDXL,base_transforms/train-00006-of-00008.parquet#1919,1e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#1944,2e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#1947,0.00219
+SDXL,base_transforms/train-00006-of-00008.parquet#1974,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#1982,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#2048,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#2051,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#2127,1e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#2146,0.03342
+SDXL,base_transforms/train-00006-of-00008.parquet#2160,0.00057
+SDXL,base_transforms/train-00006-of-00008.parquet#2209,8e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#2246,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#2275,7e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#2293,3e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#2309,0.04585
+SDXL,base_transforms/train-00006-of-00008.parquet#2315,1e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#2324,0.00469
+SDXL,base_transforms/train-00006-of-00008.parquet#2468,0.00351
+SDXL,base_transforms/train-00006-of-00008.parquet#2499,0.00053
+SDXL,base_transforms/train-00006-of-00008.parquet#2519,0.00315
+SDXL,base_transforms/train-00006-of-00008.parquet#2524,1e-04
+SDXL,base_transforms/train-00006-of-00008.parquet#2584,6e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#2624,1e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#2628,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#2704,0.00035
+SDXL,base_transforms/train-00006-of-00008.parquet#2744,0.00095
+SDXL,base_transforms/train-00006-of-00008.parquet#2755,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#2830,0.01583
+SDXL,base_transforms/train-00006-of-00008.parquet#2866,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#2890,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#2925,0.00092
+SDXL,base_transforms/train-00006-of-00008.parquet#2958,1e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#2961,0.00392
+SDXL,base_transforms/train-00006-of-00008.parquet#2967,0.00068
+SDXL,base_transforms/train-00006-of-00008.parquet#2983,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#3005,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#3055,0.00391
+SDXL,base_transforms/train-00006-of-00008.parquet#3101,2e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#3137,0.00015
+SDXL,base_transforms/train-00006-of-00008.parquet#3208,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#3216,0.05877
+SDXL,base_transforms/train-00006-of-00008.parquet#3231,0.50235
+SDXL,base_transforms/train-00006-of-00008.parquet#3234,6e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#3278,2e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#3281,3e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#3292,0.0004
+SDXL,base_transforms/train-00006-of-00008.parquet#3307,0.00068
+SDXL,base_transforms/train-00006-of-00008.parquet#3322,0.00035
+SDXL,base_transforms/train-00006-of-00008.parquet#3348,0.00782
+SDXL,base_transforms/train-00006-of-00008.parquet#3362,0.00228
+SDXL,base_transforms/train-00006-of-00008.parquet#3389,0.00482
+SDXL,base_transforms/train-00006-of-00008.parquet#3401,0.001
+SDXL,base_transforms/train-00006-of-00008.parquet#3403,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#3407,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#3436,0.03269
+SDXL,base_transforms/train-00006-of-00008.parquet#3437,2e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#3439,2e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#3441,3e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#3450,0.00038
+SDXL,base_transforms/train-00006-of-00008.parquet#3457,0.00043
+SDXL,base_transforms/train-00006-of-00008.parquet#3500,3e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#3522,0.00331
+SDXL,base_transforms/train-00006-of-00008.parquet#3524,0.00241
+SDXL,base_transforms/train-00006-of-00008.parquet#3549,0.00417
+SDXL,base_transforms/train-00006-of-00008.parquet#3560,1e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#3561,0.00298
+SDXL,base_transforms/train-00006-of-00008.parquet#3562,0.00213
+SDXL,base_transforms/train-00006-of-00008.parquet#3565,0.00014
+SDXL,base_transforms/train-00006-of-00008.parquet#3612,0.00243
+SDXL,base_transforms/train-00006-of-00008.parquet#3668,0.00091
+SDXL,base_transforms/train-00006-of-00008.parquet#3673,0.01841
+SDXL,base_transforms/train-00006-of-00008.parquet#3681,0.00713
+SDXL,base_transforms/train-00006-of-00008.parquet#3703,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#3756,7e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#3779,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#3796,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#3809,7e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#3814,5e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#3836,4e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#3912,0.00091
+SDXL,base_transforms/train-00006-of-00008.parquet#3920,0.00879
+SDXL,base_transforms/train-00006-of-00008.parquet#3934,0.00021
+SDXL,base_transforms/train-00006-of-00008.parquet#3975,0.00018
+SDXL,base_transforms/train-00006-of-00008.parquet#3990,0.00351
+SDXL,base_transforms/train-00006-of-00008.parquet#3995,0.00018
+SDXL,base_transforms/train-00006-of-00008.parquet#4099,0.20513
+SDXL,base_transforms/train-00006-of-00008.parquet#4106,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#4160,3e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#4204,6e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#4223,0.00045
+SDXL,base_transforms/train-00006-of-00008.parquet#4230,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#4271,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#4275,0.1072
+SDXL,base_transforms/train-00006-of-00008.parquet#4282,0.00624
+SDXL,base_transforms/train-00006-of-00008.parquet#4365,0.00026
+SDXL,base_transforms/train-00006-of-00008.parquet#4380,0.03427
+SDXL,base_transforms/train-00006-of-00008.parquet#4385,0.0011
+SDXL,base_transforms/train-00006-of-00008.parquet#4454,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#4455,7e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#4486,5e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#4518,0.00519
+SDXL,base_transforms/train-00006-of-00008.parquet#4521,2e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#4543,0.01059
+SDXL,base_transforms/train-00006-of-00008.parquet#4548,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#4566,1e-04
+SDXL,base_transforms/train-00006-of-00008.parquet#4641,6e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#4649,0.00206
+SDXL,base_transforms/train-00006-of-00008.parquet#4661,9e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#4678,0.07918
+SDXL,base_transforms/train-00006-of-00008.parquet#4748,4e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#4805,0.00014
+SDXL,base_transforms/train-00006-of-00008.parquet#4841,0.00039
+SDXL,base_transforms/train-00006-of-00008.parquet#4867,0.00026
+SDXL,base_transforms/train-00006-of-00008.parquet#4907,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#4929,0.00016
+SDXL,base_transforms/train-00006-of-00008.parquet#4938,6e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#4969,0.00041
+SDXL,base_transforms/train-00006-of-00008.parquet#4973,0.00016
+SDXL,base_transforms/train-00006-of-00008.parquet#4975,0.04245
+SDXL,base_transforms/train-00006-of-00008.parquet#4997,0.00023
+SDXL,base_transforms/train-00006-of-00008.parquet#5031,0.01254
+SDXL,base_transforms/train-00006-of-00008.parquet#5048,3e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#5052,1e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#5053,0.00038
+SDXL,base_transforms/train-00006-of-00008.parquet#5110,0.01437
+SDXL,base_transforms/train-00006-of-00008.parquet#5133,0.00613
+SDXL,base_transforms/train-00006-of-00008.parquet#5140,0.00047
+SDXL,base_transforms/train-00006-of-00008.parquet#5159,0.00017
+SDXL,base_transforms/train-00006-of-00008.parquet#5169,4e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#5171,1e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#5198,0.03939
+SDXL,base_transforms/train-00006-of-00008.parquet#5206,0.00391
+SDXL,base_transforms/train-00006-of-00008.parquet#5242,0.01521
+SDXL,base_transforms/train-00006-of-00008.parquet#5282,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#5290,0.00963
+SDXL,base_transforms/train-00006-of-00008.parquet#5304,0.00049
+SDXL,base_transforms/train-00006-of-00008.parquet#5404,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#5412,0.00744
+SDXL,base_transforms/train-00006-of-00008.parquet#5414,0.06366
+SDXL,base_transforms/train-00006-of-00008.parquet#5439,1e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#5463,5e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#5466,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#5497,0.00038
+SDXL,base_transforms/train-00006-of-00008.parquet#5536,0.00011
+SDXL,base_transforms/train-00006-of-00008.parquet#5543,1e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#5550,7e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#5571,0.00164
+SDXL,base_transforms/train-00006-of-00008.parquet#5628,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#5686,0.013
+SDXL,base_transforms/train-00006-of-00008.parquet#5705,0.00011
+SDXL,base_transforms/train-00006-of-00008.parquet#5730,0.00351
+SDXL,base_transforms/train-00006-of-00008.parquet#5747,4e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#5769,3e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#5771,4e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#5864,1e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#5905,0.00013
+SDXL,base_transforms/train-00006-of-00008.parquet#5942,0.08734
+SDXL,base_transforms/train-00006-of-00008.parquet#5950,0.00506
+SDXL,base_transforms/train-00006-of-00008.parquet#5957,7e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#5997,0.00235
+SDXL,base_transforms/train-00006-of-00008.parquet#6092,5e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#6109,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#6110,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#6131,0.00855
+SDXL,base_transforms/train-00006-of-00008.parquet#6143,0.00073
+SDXL,base_transforms/train-00006-of-00008.parquet#6201,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#6335,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#6373,1e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#6392,0.02343
+SDXL,base_transforms/train-00006-of-00008.parquet#6439,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#6470,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#6529,0.0
+SDXL,base_transforms/train-00006-of-00008.parquet#6544,1e-05
+SDXL,base_transforms/train-00006-of-00008.parquet#6548,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#29,7e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#32,1e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#75,1e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#107,3e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#133,0.00262
+SDXL,base_transforms/train-00007-of-00008.parquet#167,0.0002
+SDXL,base_transforms/train-00007-of-00008.parquet#320,1e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#390,0.00034
+SDXL,base_transforms/train-00007-of-00008.parquet#420,5e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#426,0.00771
+SDXL,base_transforms/train-00007-of-00008.parquet#433,0.00111
+SDXL,base_transforms/train-00007-of-00008.parquet#451,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#468,0.00096
+SDXL,base_transforms/train-00007-of-00008.parquet#514,0.00042
+SDXL,base_transforms/train-00007-of-00008.parquet#546,0.01192
+SDXL,base_transforms/train-00007-of-00008.parquet#594,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#596,0.03386
+SDXL,base_transforms/train-00007-of-00008.parquet#633,0.00846
+SDXL,base_transforms/train-00007-of-00008.parquet#639,0.0004
+SDXL,base_transforms/train-00007-of-00008.parquet#640,6e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#643,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#717,0.01064
+SDXL,base_transforms/train-00007-of-00008.parquet#722,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#733,8e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#796,0.60812
+SDXL,base_transforms/train-00007-of-00008.parquet#821,3e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#841,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#856,0.26196
+SDXL,base_transforms/train-00007-of-00008.parquet#903,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#913,0.00065
+SDXL,base_transforms/train-00007-of-00008.parquet#919,0.01678
+SDXL,base_transforms/train-00007-of-00008.parquet#934,0.00033
+SDXL,base_transforms/train-00007-of-00008.parquet#941,8e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#942,2e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#976,4e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#978,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#997,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#1000,0.00018
+SDXL,base_transforms/train-00007-of-00008.parquet#1016,0.00036
+SDXL,base_transforms/train-00007-of-00008.parquet#1032,0.07945
+SDXL,base_transforms/train-00007-of-00008.parquet#1083,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#1119,0.00151
+SDXL,base_transforms/train-00007-of-00008.parquet#1139,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#1152,0.00254
+SDXL,base_transforms/train-00007-of-00008.parquet#1173,1e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#1195,3e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#1199,1e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#1204,0.00281
+SDXL,base_transforms/train-00007-of-00008.parquet#1237,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#1245,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#1251,0.00024
+SDXL,base_transforms/train-00007-of-00008.parquet#1279,0.00085
+SDXL,base_transforms/train-00007-of-00008.parquet#1300,1e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#1324,0.00157
+SDXL,base_transforms/train-00007-of-00008.parquet#1355,5e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#1356,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#1379,0.00097
+SDXL,base_transforms/train-00007-of-00008.parquet#1398,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#1417,0.0498
+SDXL,base_transforms/train-00007-of-00008.parquet#1501,0.00595
+SDXL,base_transforms/train-00007-of-00008.parquet#1516,0.01317
+SDXL,base_transforms/train-00007-of-00008.parquet#1525,2e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#1543,0.00013
+SDXL,base_transforms/train-00007-of-00008.parquet#1551,0.03433
+SDXL,base_transforms/train-00007-of-00008.parquet#1581,0.00011
+SDXL,base_transforms/train-00007-of-00008.parquet#1582,0.06624
+SDXL,base_transforms/train-00007-of-00008.parquet#1609,0.0265
+SDXL,base_transforms/train-00007-of-00008.parquet#1615,1e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#1624,0.14571
+SDXL,base_transforms/train-00007-of-00008.parquet#1631,4e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#1634,2e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#1642,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#1656,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#1672,0.0084
+SDXL,base_transforms/train-00007-of-00008.parquet#1673,0.00016
+SDXL,base_transforms/train-00007-of-00008.parquet#1738,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#1775,0.00985
+SDXL,base_transforms/train-00007-of-00008.parquet#1786,0.00519
+SDXL,base_transforms/train-00007-of-00008.parquet#1807,0.0004
+SDXL,base_transforms/train-00007-of-00008.parquet#1812,0.02401
+SDXL,base_transforms/train-00007-of-00008.parquet#1815,0.00248
+SDXL,base_transforms/train-00007-of-00008.parquet#1898,0.27122
+SDXL,base_transforms/train-00007-of-00008.parquet#1971,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#1995,0.00058
+SDXL,base_transforms/train-00007-of-00008.parquet#2044,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#2048,0.0002
+SDXL,base_transforms/train-00007-of-00008.parquet#2057,0.00295
+SDXL,base_transforms/train-00007-of-00008.parquet#2060,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#2061,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#2072,0.00016
+SDXL,base_transforms/train-00007-of-00008.parquet#2090,0.06555
+SDXL,base_transforms/train-00007-of-00008.parquet#2105,0.00772
+SDXL,base_transforms/train-00007-of-00008.parquet#2119,6e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#2143,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#2148,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#2163,8e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#2279,0.00018
+SDXL,base_transforms/train-00007-of-00008.parquet#2430,0.00244
+SDXL,base_transforms/train-00007-of-00008.parquet#2463,0.00027
+SDXL,base_transforms/train-00007-of-00008.parquet#2464,0.01174
+SDXL,base_transforms/train-00007-of-00008.parquet#2465,0.00285
+SDXL,base_transforms/train-00007-of-00008.parquet#2483,2e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#2497,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#2536,0.00026
+SDXL,base_transforms/train-00007-of-00008.parquet#2547,2e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#2556,0.00037
+SDXL,base_transforms/train-00007-of-00008.parquet#2566,0.00012
+SDXL,base_transforms/train-00007-of-00008.parquet#2590,1e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#2701,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#2831,0.00012
+SDXL,base_transforms/train-00007-of-00008.parquet#2909,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#2911,0.00015
+SDXL,base_transforms/train-00007-of-00008.parquet#2912,1e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#2929,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#2939,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#2959,0.00079
+SDXL,base_transforms/train-00007-of-00008.parquet#2982,2e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#3002,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#3020,0.00161
+SDXL,base_transforms/train-00007-of-00008.parquet#3021,1e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#3031,6e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#3050,3e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#3058,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#3084,9e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#3167,6e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#3199,0.10495
+SDXL,base_transforms/train-00007-of-00008.parquet#3201,0.00033
+SDXL,base_transforms/train-00007-of-00008.parquet#3241,0.08636
+SDXL,base_transforms/train-00007-of-00008.parquet#3256,0.0019
+SDXL,base_transforms/train-00007-of-00008.parquet#3298,0.00451
+SDXL,base_transforms/train-00007-of-00008.parquet#3317,0.00014
+SDXL,base_transforms/train-00007-of-00008.parquet#3342,0.00013
+SDXL,base_transforms/train-00007-of-00008.parquet#3422,6e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#3427,4e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#3457,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#3469,0.00012
+SDXL,base_transforms/train-00007-of-00008.parquet#3532,2e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#3539,0.0079
+SDXL,base_transforms/train-00007-of-00008.parquet#3630,1e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#3670,1e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#3713,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#3771,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#3782,0.00079
+SDXL,base_transforms/train-00007-of-00008.parquet#3818,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#3839,6e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#3854,0.02662
+SDXL,base_transforms/train-00007-of-00008.parquet#3892,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#3896,0.00119
+SDXL,base_transforms/train-00007-of-00008.parquet#3925,0.00742
+SDXL,base_transforms/train-00007-of-00008.parquet#3927,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#3930,0.07848
+SDXL,base_transforms/train-00007-of-00008.parquet#3933,0.00041
+SDXL,base_transforms/train-00007-of-00008.parquet#3939,0.01331
+SDXL,base_transforms/train-00007-of-00008.parquet#3989,2e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#4000,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#4035,5e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#4037,0.02361
+SDXL,base_transforms/train-00007-of-00008.parquet#4057,0.00022
+SDXL,base_transforms/train-00007-of-00008.parquet#4130,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#4136,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#4155,1e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#4167,0.00011
+SDXL,base_transforms/train-00007-of-00008.parquet#4175,0.00039
+SDXL,base_transforms/train-00007-of-00008.parquet#4186,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#4193,0.00021
+SDXL,base_transforms/train-00007-of-00008.parquet#4211,0.00026
+SDXL,base_transforms/train-00007-of-00008.parquet#4227,0.00011
+SDXL,base_transforms/train-00007-of-00008.parquet#4252,0.05746
+SDXL,base_transforms/train-00007-of-00008.parquet#4257,0.0005
+SDXL,base_transforms/train-00007-of-00008.parquet#4294,0.00068
+SDXL,base_transforms/train-00007-of-00008.parquet#4343,0.0695
+SDXL,base_transforms/train-00007-of-00008.parquet#4361,0.00646
+SDXL,base_transforms/train-00007-of-00008.parquet#4387,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#4404,0.00037
+SDXL,base_transforms/train-00007-of-00008.parquet#4462,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#4529,1e-04
+SDXL,base_transforms/train-00007-of-00008.parquet#4554,3e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#4595,8e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#4601,0.00023
+SDXL,base_transforms/train-00007-of-00008.parquet#4611,0.00033
+SDXL,base_transforms/train-00007-of-00008.parquet#4614,0.00074
+SDXL,base_transforms/train-00007-of-00008.parquet#4687,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#4746,0.01494
+SDXL,base_transforms/train-00007-of-00008.parquet#4778,0.00115
+SDXL,base_transforms/train-00007-of-00008.parquet#4793,0.00022
+SDXL,base_transforms/train-00007-of-00008.parquet#4822,0.01135
+SDXL,base_transforms/train-00007-of-00008.parquet#4826,1e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#4827,0.00048
+SDXL,base_transforms/train-00007-of-00008.parquet#4862,2e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#4864,0.01794
+SDXL,base_transforms/train-00007-of-00008.parquet#4908,0.00013
+SDXL,base_transforms/train-00007-of-00008.parquet#4911,2e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#4942,3e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#4994,0.00198
+SDXL,base_transforms/train-00007-of-00008.parquet#5005,0.00049
+SDXL,base_transforms/train-00007-of-00008.parquet#5011,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#5066,1e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#5073,2e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#5087,0.00104
+SDXL,base_transforms/train-00007-of-00008.parquet#5093,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#5140,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#5150,0.00177
+SDXL,base_transforms/train-00007-of-00008.parquet#5175,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#5253,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#5281,0.00138
+SDXL,base_transforms/train-00007-of-00008.parquet#5295,0.00349
+SDXL,base_transforms/train-00007-of-00008.parquet#5320,5e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#5327,2e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#5357,0.00027
+SDXL,base_transforms/train-00007-of-00008.parquet#5415,0.02325
+SDXL,base_transforms/train-00007-of-00008.parquet#5515,0.00188
+SDXL,base_transforms/train-00007-of-00008.parquet#5535,0.00012
+SDXL,base_transforms/train-00007-of-00008.parquet#5548,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#5565,2e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#5590,0.00069
+SDXL,base_transforms/train-00007-of-00008.parquet#5600,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#5617,1e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#5682,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#5687,0.00527
+SDXL,base_transforms/train-00007-of-00008.parquet#5765,1e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#5815,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#5816,0.00117
+SDXL,base_transforms/train-00007-of-00008.parquet#5819,0.00046
+SDXL,base_transforms/train-00007-of-00008.parquet#5830,0.00023
+SDXL,base_transforms/train-00007-of-00008.parquet#5872,0.01116
+SDXL,base_transforms/train-00007-of-00008.parquet#5890,6e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#5915,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#5923,3e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#5955,0.0002
+SDXL,base_transforms/train-00007-of-00008.parquet#5962,0.00277
+SDXL,base_transforms/train-00007-of-00008.parquet#5978,0.00023
+SDXL,base_transforms/train-00007-of-00008.parquet#5990,0.00052
+SDXL,base_transforms/train-00007-of-00008.parquet#5995,0.00274
+SDXL,base_transforms/train-00007-of-00008.parquet#6023,0.05441
+SDXL,base_transforms/train-00007-of-00008.parquet#6024,9e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#6047,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#6088,0.00171
+SDXL,base_transforms/train-00007-of-00008.parquet#6156,0.0048
+SDXL,base_transforms/train-00007-of-00008.parquet#6190,3e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#6199,0.00015
+SDXL,base_transforms/train-00007-of-00008.parquet#6322,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#6350,2e-05
+SDXL,base_transforms/train-00007-of-00008.parquet#6389,0.00283
+SDXL,base_transforms/train-00007-of-00008.parquet#6433,0.18993
+SDXL,base_transforms/train-00007-of-00008.parquet#6460,0.0
+SDXL,base_transforms/train-00007-of-00008.parquet#6469,0.05184
+SDXL,base_transforms/train-00007-of-00008.parquet#6484,0.00234
+SDXL,base_transforms/train-00007-of-00008.parquet#6495,0.00032
+SDXL,base_transforms/train-00007-of-00008.parquet#6586,0.00065
+SDXL,base_transforms/train-00007-of-00008.parquet#6592,4e-05

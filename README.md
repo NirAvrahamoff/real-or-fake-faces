@@ -20,7 +20,9 @@ Deep Learning course project, Ariel University, 2026. Nir Avrahamoff.
 
 **Shortcut check.** File size, brightness, contrast and sharpness say almost nothing about the class (AUC 0.45 to 0.51, where 0.5 is chance).
 
-**Duplicates.** No identical file appears in more than one split. Many of the fakes do have near duplicates, though: about 30% of the fake test images look almost the same as a fake in the training set (same face and background, tiny differences), against 0.3% of the real ones. This comes from the dataset and its original split. The effect on the main model is small: it catches 95.5% of the fakes with a close match and 94.0% of those without one. Without the fakes that may have a match, balanced accuracy would be about 95.2% instead of 95.6%. The DenseNet121 models were not saved, so they could not be checked this way.
+**Duplicates.** No identical file appears in more than one split. Many of the fakes do have near duplicates, though: 30.1% of the fake test images look almost the same as a fake in the training set (same face and background, tiny differences), while only 0.2% of the real test images have such a match among the real training images. This comes from the dataset and its original split. A match means at most 30 different bits in a 256-bit difference hash. In 24 random pairs of fakes checked by eye, 12 of them close to the threshold, all 24 showed the same picture. The effect on the main model is small: it catches 95.5% of the fakes with a match and 93.9% of the fakes without one (more than 45 different bits). Using only the fakes without a match, balanced accuracy is 95.15% instead of 95.66%. The DenseNet121 models were not saved, so they could not be checked this way.
+
+![Random pairs of a fake test image and its closest fake training image](figures/near_duplicates.jpg)
 
 ## Method
 
@@ -62,7 +64,7 @@ The 95% interval of each test accuracy is at most ±0.6 points, from sampling al
 | StyleGAN2, new | 27.7% | 19.0% |
 | Stable Diffusion XL, new | 0.8% | 0.0% |
 
-These were the first images of each source. A larger random sample gives the main CNN almost the same result: 27.3% of 1,200 StyleGAN2 images and 0.6% of 2,016 Stable Diffusion XL images.
+These were the first images of each source. A larger random sample (seed 42, `checks/random_generators.py`) gives the main CNN a similar result: 27.3% of 1,200 StyleGAN2 images and 0.3% of 2,000 Stable Diffusion XL images. The chosen images are listed in `results/random_generators.csv`.
 
 **Damaged images.** Accuracy on 2,000 test images:
 
@@ -102,7 +104,7 @@ real-or-fake-faces/
 │   └── quiz_a.png, quiz_b.png            # the two faces used in notebook 01
 ├── models/real_or_fake_cnn.keras         # the main model
 ├── predict.py                            # classify your own images
-├── checks/                               # full test through predict.py, near duplicates
+├── checks/                               # full test, near duplicates, random samples
 ├── tests/                                # quick tests of predict.py
 ├── results/                              # metrics and training histories
 └── figures/
@@ -117,7 +119,7 @@ pip install -r requirements.txt
 python predict.py notebooks/quiz_a.png notebooks/quiz_b.png
 ```
 
-Run `python -m pytest` for the quick tests.
+Run `python -m pytest` for the quick tests. To repeat the extra checks, run `evaluate_predict.py`, then `near_duplicates.py` and `random_generators.py` from `checks/`. They need no GPU, but download about 8 GB in total.
 
 `quiz_b.png` is the fake from finding 5, and the model gets it wrong.
 

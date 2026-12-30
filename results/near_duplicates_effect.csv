@@ -1,0 +1,4 @@
+fakes,count,caught,balanced_accuracy
+all,10000,0.9496,0.9566
+with a match,3014,0.9549,0.9592
+without a match,4969,0.9394,0.9515

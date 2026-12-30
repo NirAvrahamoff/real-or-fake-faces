@@ -1,0 +1,7 @@
+images,compared_with,label,identical_files,distance<=10,distance<=20,distance<=30,distance<=45
+test,train,real,0,0.0,0.0,0.0021,0.0526
+test,train,fake,0,0.0246,0.1515,0.3014,0.5031
+test,validation,real,0,0.0,0.0,0.0006,0.0199
+test,validation,fake,0,0.0046,0.0363,0.0746,0.1942
+validation,train,real,0,0.0,0.0003,0.0023,0.0584
+validation,train,fake,0,0.0205,0.1495,0.3067,0.4997
