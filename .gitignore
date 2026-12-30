@@ -13,3 +13,4 @@ hf/
 hf_sg2/
 hf_sdxl/
 outputs/
+.pytest_cache/

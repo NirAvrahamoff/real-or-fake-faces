@@ -18,7 +18,9 @@ Deep Learning course project, Ariel University, 2026. Nir Avrahamoff.
 | validation | 20,000 | choosing models (5,000 of them used) |
 | test | 20,000 | final evaluation |
 
-**Shortcut check.** File size, brightness, contrast and sharpness each separate the classes no better than chance (AUC 0.45 to 0.51), and no identical file appears in both train and test.
+**Shortcut check.** File size, brightness, contrast and sharpness say almost nothing about the class (AUC 0.45 to 0.51, where 0.5 is chance).
+
+**Duplicates.** No identical file appears in more than one split. Many of the fakes do have near duplicates, though: about 30% of the fake test images look almost the same as a fake in the training set (same face and background, tiny differences), against 0.3% of the real ones. This comes from the dataset and its original split. The effect on the main model is small: it catches 95.5% of the fakes with a close match and 94.0% of those without one. Without the fakes that may have a match, balanced accuracy would be about 95.2% instead of 95.6%. The DenseNet121 models were not saved, so they could not be checked this way.
 
 ## Method
 
@@ -47,7 +49,9 @@ The input is 180x180 unless stated otherwise.
 | DenseNet121, all layers, 256x256 | 20,000 | 99.8% | 99.85% |
 | DenseNet121, all layers, 256x256 | 100,000 | 100.0% | 99.97% |
 
-The main model has precision 96.3%, recall 94.9% and AUC 0.99 on the test set. The 95% interval of each test accuracy is at most ±0.6 points, from sampling alone.
+The main model has precision 96.3%, recall 94.9% and AUC 0.99 on the test set. `predict.py` prepares images a little differently (crop, resize and JPEG, so that any photo can be used). On the full test set this gives 95.6% as well, and changes the answer for 138 of the 20,000 images.
+
+The 95% interval of each test accuracy is at most ±0.6 points, from sampling alone.
 
 **Outside the dataset.** Share of images each model calls fake, 600 images per source:
 
@@ -57,6 +61,8 @@ The main model has precision 96.3%, recall 94.9% and AUC 0.99 on the test set. T
 | StyleGAN, seen in training | 95.5% | 100.0% |
 | StyleGAN2, new | 27.7% | 19.0% |
 | Stable Diffusion XL, new | 0.8% | 0.0% |
+
+These were the first images of each source. A larger random sample gives the main CNN almost the same result: 27.3% of 1,200 StyleGAN2 images and 0.6% of 2,016 Stable Diffusion XL images.
 
 **Damaged images.** Accuracy on 2,000 test images:
 
@@ -80,6 +86,9 @@ The main model has precision 96.3%, recall 94.9% and AUC 0.99 on the test set. T
 ## Limitations
 
 - Each model was trained once, so differences of about a point between similar models are not reliable. The gap between dropout with and without flip is one of them.
+- The test set was used to compare all the models, including the follow-up experiment, so it is not a completely fresh test for DenseNet121.
+- The near duplicates described above make the test set a little easier than new StyleGAN images would be.
+- `predict.py` crops the center of the image and does not look for a face, so the face should be in the middle.
 - Only two unseen generators were tested, and the Stable Diffusion XL set includes some illustrations.
 - The model should not be used to judge images from the internet.
 
@@ -93,6 +102,8 @@ real-or-fake-faces/
 │   └── quiz_a.png, quiz_b.png            # the two faces used in notebook 01
 ├── models/real_or_fake_cnn.keras         # the main model
 ├── predict.py                            # classify your own images
+├── checks/                               # full test through predict.py, near duplicates
+├── tests/                                # quick tests of predict.py
 ├── results/                              # metrics and training histories
 └── figures/
 ```
@@ -105,6 +116,8 @@ cd real-or-fake-faces
 pip install -r requirements.txt
 python predict.py notebooks/quiz_a.png notebooks/quiz_b.png
 ```
+
+Run `python -m pytest` for the quick tests.
 
 `quiz_b.png` is the fake from finding 5, and the model gets it wrong.
 

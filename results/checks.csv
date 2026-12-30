@@ -1,0 +1,10 @@
+check,model,images,value
+"accuracy, images loaded as in training",final_100k,20000,0.9566
+"accuracy, images loaded by predict.py",final_100k,20000,0.9560
+"accuracy, JPEG 50, full test set",final_100k,20000,0.9141
+"accuracy, shrink to 64, full test set",final_100k,20000,0.7970
+"accuracy, blur r=2, full test set",final_100k,20000,0.7082
+"fakes caught, near duplicate in train (distance <= 30)",final_100k,3018,0.9546
+"fakes caught, no close match in train (distance > 45)",final_100k,4913,0.9400
+"StyleGAN2 caught, random sample",final_100k,1200,0.2733
+"SDXL caught, random sample from all 8 files",final_100k,2016,0.0060
